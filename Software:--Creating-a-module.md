@@ -58,7 +58,7 @@ if Config.MOTION_PIN is not None:
 This implementation approach means that if the framework was used without a motion sensor, the constant `MOTION_PIN` could simply be set to `None` and the motion code would not be executed. It also means any behaviour that would normally be triggered by the event `motion` being fired would never execute, but there would not be any missing dependencies causing errors at runtime.
 
 ## Triggering periodic behaviour within a module (loop event)
-There are 4 events that are fired periodically during the execution of the code.
+There are several events that are fired periodically during the execution of the code.
 - `loop`: published once every loop of the `main.py` code.
 - `loop:1`: published every second
 - `loop:30`: published every 30 seconds
