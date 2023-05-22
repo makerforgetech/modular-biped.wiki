@@ -1,3 +1,16 @@
+This project is designed to provide a flexible and modular framework for robotics development using Python and C++ on the Raspberry Pi and Arduino platforms. It aims to enable developers, robotics enthusiasts, and curious individuals to experiment, create, and customize their own biped robots. With a range of features and functionalities, the Modular Biped Robot Project offers an exciting opportunity to explore the world of robotics.
+
+Once assembled, the software can be  installed and run with the following steps.
+
+Note: You may not need all steps if you do not have all the hardware components.
+
+## Clone the repository
+
+```
+git clone https://github.com/dmt-labs/modular-biped.git
+```
+
+
 ## Installation
 ```
 chmod 777 install.sh
@@ -19,20 +32,18 @@ To execute startup including a preview of the video feed (not available via SSH)
 ./preview_startup.sh
 ```
 
-###Testing
+### Testing
 ```
 python3 -m pytest --cov=modules --cov-report term-missing
 ```
-## Features
+## Feature specific configuration
 
-### Facial detection and tracking
-Using the Raspberry Pi camera
-
-### Servo control
-Control of up to 9 servos via an arduino serial connection
+### Configuration file
+All general and feature specific configuration can be added to the config file `config.py` in the project `modules` directory.
 
 ### Battery monitor
 Both external and software integrated via the arduino serial connection
+The battery monitor uses analog input from pin A0 to read the voltage of the battery. This is then compared to a minimum value. If the value is lower than the minimum the arduino will send a signal to the pi to shut down. This reference value must be adjusted depending on your supply voltage and battery type.
 
 ### Auto shutdown
 Add the startup command to the boot file on the pi (edit `/etc/rc.local`)
@@ -66,7 +77,7 @@ https://github.com/gumslone/raspi_buzzer_player.git
 ### Motion Sensor
 An RCWL-0516 microwave radar sensor is equipped on GPIO 13
 
-### Stereo MEMS Mics
+### Stereo i2s MEMS Mics
 GPIO 18, 19 and 20 allow stereo MEMS microphones as audio input
 ```
 Mic 3V to Pi 3.3V
@@ -160,7 +171,7 @@ In order to use the Raspberry Pi’s serial port, we need to disable getty (the 
 #### Connection via serial pins
 Connect the Pi GPIO 14 & 15 (tx & rx) to the arduino tx & rx (tx -> rx in both directions!) via a logic level shifter, as the Pi is 3v3 and the arduino is (most likely) 5v.
 
-####Upload to Arduino over serial pins
+#### Upload to Arduino over serial pins
 To upload over serial pins, press the reset button on the Arduino at the point that the IDE starts 'uploading' (after compile), otherwise a sync error will display.
 
 ### Neopixel
@@ -175,6 +186,3 @@ sudo vim /boot/config.txt
 This is also why the application must be executed with `sudo`
 
 https://learn.adafruit.com/neopixels-on-raspberry-pi/python-usage
-
-## PCBs
-Prefabricated PCBs are available for this project in the `circuits` folder. This allows the connection between the core components as described above.

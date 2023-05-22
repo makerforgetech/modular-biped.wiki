@@ -6,9 +6,15 @@ Welcome to the Modular Biped Robot Project Wiki! This wiki serves as a comprehen
 
 The Modular Biped Robot Project is designed to provide a flexible and modular framework for robotics development using Python and C++ on the Raspberry Pi and Arduino platforms. It aims to enable developers, robotics enthusiasts, and curious individuals to experiment, create, and customize their own biped robots. With a range of features and functionalities, the Modular Biped Robot Project offers an exciting opportunity to explore the world of robotics.
 
+## Versioning
+
+As this documentation was created for the third version of the project, it will reflect that version's functionality. For version 2 please watch the guide videos on the YouTube channel.
+
+[Companion Robot v2 Playlist](https://www.youtube.com/watch?v=2DVJ5xxAuWY&list=PL_ua9QbuRTv6Kh8hiEXXVqywS8pklZraT)
+
 ## Getting Started
 
-If you're new to the project, this section will guide you through the initial steps of setting up and getting started with the platform. It covers the following topics:
+If you're new to the project, this wiki will guide you through the initial steps of setting up and getting started with the platform. It covers the following topics:
 
 - **Installation**: A step-by-step guide on how to install the necessary components, libraries, and dependencies to get your Modular Biped Robot up and running.
 
@@ -18,9 +24,11 @@ If you're new to the project, this section will guide you through the initial st
 
 - **Running the Robot**: Guidance on executing the Modular Biped Robot software, including different startup options and control mechanisms.
 
+- **Adding functionality**: Building your own modules to change and improve the functionality of the project.
+
 ## Features
 
-This section provides an in-depth overview of the features and functionalities offered by the Modular Biped Robot platform. Each feature is explained in detail, along with relevant configuration settings, wiring diagrams, and external references. Here are some of the key features covered:
+The project has several key features that can be modified and extended:
 
 - **Leg Movement and Inverse Kinematics**: Implementing balancing algorithms to enable bipedal animation.
 
@@ -32,9 +40,9 @@ This section provides an in-depth overview of the features and functionalities o
 
 - **Battery Monitoring and Power Management**: Implementing battery monitoring systems and power management to ensure efficient and safe robot operation.
 
-## PCBs
+## Elecronics (PCBs)
 
-For those interested in creating custom PCBs for the Modular Biped Robot, this section provides pre-fabricated PCB designs available in the project's `circuits` folder. These PCBs facilitate the connection between the core components of the robot, ensuring efficient and reliable integration.
+For those interested in creating custom PCBs for the Modular Biped Robot, the repository also includes pre-fabricated PCB designs available in the project's `circuits` folder. These PCBs facilitate the connection between the core components of the robot, ensuring efficient and reliable integration. The gerber files are available to make ordering easy, and the design files are available in Frizing compatible format.
 
 ## Contributions and Discussions
 
