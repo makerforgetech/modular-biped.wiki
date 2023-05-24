@@ -176,7 +176,7 @@ To upload over serial pins, press the reset button on the Arduino at the point t
 
 ### Neopixel
 
-WS1820B support is included via the Pi GPIO pin 12. Unfortunately to support this you must disable audio on the Pi.
+WS1820B support is included via the Pi GPIO pin 12. Unfortunately to support this you must disable audio on the Pi. (see the [discussion](https://github.com/dmt-labs/modular-biped/discussions/19))
 
 ```
 sudo vim /boot/config.txt
