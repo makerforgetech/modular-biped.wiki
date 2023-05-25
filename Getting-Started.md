@@ -1,188 +1,31 @@
-This project is designed to provide a flexible and modular framework for robotics development using Python and C++ on the Raspberry Pi and Arduino platforms. It aims to enable developers, robotics enthusiasts, and curious individuals to experiment, create, and customize their own biped robots. With a range of features and functionalities, the Modular Biped Robot Project offers an exciting opportunity to explore the world of robotics.
+# Getting Started
 
-Once assembled, the software can be  installed and run with the following steps.
+If you're new to the project, this wiki will guide you through the initial steps of setting up and getting started with the platform. It covers the following topics:
 
-Note: You may not need all steps if you do not have all the hardware components.
+- **Installation**: A step-by-step guide on how to install the necessary components, libraries, and dependencies to get your Modular Biped Robot up and running.
 
-## Clone the repository
+- **Electronics Setup**: Instructions on how to connect the various hardware components, including the Raspberry Pi, Arduino, sensors, actuators, and other peripherals.
 
-```
-git clone https://github.com/dmt-labs/modular-biped.git
-```
+- **Software Configuration**: Details on configuring the software environment, including setting up serial communication with Arduino and other software settings.
 
+- **Running and Testing**: Guidance on executing the Modular Biped Robot software, including different startup options and control mechanisms.
 
-## Installation
-```
-chmod 777 install.sh
-./install.sh
-```
+- **Adding Functionality**: Building your own modules to change and improve the functionality of the project.
 
-Disable audio (see Neopixels section below)
+## Features
 
-## Running
-```
-./startup.sh
-```
-To execute manual control via keyboard:
-```
-./manual_startup.sh
-```
-To execute startup including a preview of the video feed (not available via SSH):
-```
-./preview_startup.sh
-```
+The project has several key features that can be modified and extended:
 
-### Testing
-```
-python3 -m pytest --cov=modules --cov-report term-missing
-```
-## Feature specific configuration
+- **Leg Movement and Inverse Kinematics**: Implementing balancing algorithms to enable bipedal animation.
 
-### Configuration file
-All general and feature specific configuration can be added to the config file `config.py` in the project `modules` directory.
+- **Sensor Integration**: Utilizing various sensors such as cameras, motion sensors, and accelerometers for environment perception and robot feedback.
 
-### Battery monitor
-Both external and software integrated via the arduino serial connection
-The battery monitor uses analog input from pin A0 to read the voltage of the battery. This is then compared to a minimum value. If the value is lower than the minimum the arduino will send a signal to the pi to shut down. This reference value must be adjusted depending on your supply voltage and battery type.
+- **Actuator Control**: Controlling the biped robot's servos.
 
-### Auto shutdown
-Add the startup command to the boot file on the pi (edit `/etc/rc.local`)
-This can then be stopped by running the `./stop.sh` command in the project directory.
+- **Interaction and Communication**: Enabling interaction and communication capabilities with the robot, such as speech recognition, braillespeak, and remote control interfaces.
 
-GPIO 26 is also wired to allow shutdown when brought to ground via a switch.
+- **Battery Monitoring and Power Management**: Implementing battery monitoring systems and power management to ensure efficient and safe robot operation.
 
-Guide:
-https://howchoo.com/g/mwnlytk3zmm/how-to-add-a-power-button-to-your-raspberry-pi
+## Elecronics (PCBs)
 
-Script:
-
-```
-#!/usr/bin/env python
-
-import RPi.GPIO as GPIO
-import subprocess
-
-GPIO.setmode(GPIO.BCM)
-GPIO.setup(26, GPIO.IN, pull_up_down=GPIO.PUD_UP)
-GPIO.wait_for_edge(26, GPIO.FALLING)
-
-subprocess.call(['pkill', '-f', 'main.py'], shell=False) # kill main script safely
-subprocess.call(['shutdown', '-h', 'now'], shell=False)
-```
-
-### Buzzer
-A buzzer is connected to GPIO 27 to allow for tones to be played in absence of audio output (see Neopixel below).
-https://github.com/gumslone/raspi_buzzer_player.git
-
-### Motion Sensor
-An RCWL-0516 microwave radar sensor is equipped on GPIO 13
-
-### Stereo i2s MEMS Mics
-GPIO 18, 19 and 20 allow stereo MEMS microphones as audio input
-```
-Mic 3V to Pi 3.3V
-Mic GND to Pi GND
-Mic SEL to Pi GND (this is used for channel selection, connect to either 3.3V or GND)
-Mic BCLK to BCM 18 (pin 12)
-Mic DOUT to BCM 20 (pin 38)
-Mic LRCL to BCM 19 (pin 35)
-```
-https://learn.adafruit.com/adafruit-i2s-mems-microphone-breakout/raspberry-pi-wiring-test
-
-
-```
-cd ~
-sudo pip3 install --upgrade adafruit-python-shell
-wget https://raw.githubusercontent.com/adafruit/Raspberry-Pi-Installer-Scripts/master/i2smic.py
-sudo python3 i2smic.py
-```
-
-####Test
-`arecord -l`
-`arecord -D plughw:0 -c2 -r 48000 -f S32_LE -t wav -V stereo -v file_stereo.wav`
-
-_Note:_ See below for additional configuration to support voice recognition
-
-### Speech Recognition
-Trigger word for voice recognition (currently not used):
-https://snowboy.kitt.ai/
-
-Speech recognition is enabled whenever a face is visible. 
-Ensure that the `device_index` specified in `modules/speechinput.py` matches your microphone. 
-
-See `scripts/speech.py` to list input devices and test. See below for MEMS microphone configuration
-
-### MEMS Microphone configuration for speech recognition
-
-By default the Adafruit I2S MEMS Microphone Breakout does not work with speech recognition. 
-
-To support voice recognition on the MEMS microphone(s) the following configuration changes are needed.
-
-`sudo apt-get install ladspa-sdk`
-
-Create `/etc/asound.conf` with the following content:
-
-``` 
-pcm.pluglp {
-    type ladspa
-    slave.pcm "plughw:0"
-    path "/usr/lib/ladspa"
-    capture_plugins [
-   {   
-      label hpf
-      id 1042
-   }
-        {
-                label amp_mono
-                id 1048
-                input {
-                    controls [ 30 ]
-                }
-        }
-    ]
-}
-
-pcm.lp {
-    type plug
-    slave.pcm pluglp
-}
-```
-
-This enables the device 'lp' to be referenced in voice recognition. Shown with index `18` in the example below.
-
-Sample rate should also be set to `16000`
-
-`mic = sr.Microphone(device_index=18, sample_rate=16000)`
-
-References: 
-
-* [MEMS Microphone Installation Guide](https://learn.adafruit.com/adafruit-i2s-mems-microphone-breakout/raspberry-pi-wiring-test)
-
-* [Adafruit Support discussing issue](https://forums.adafruit.com/viewtopic.php?f=50&t=181675&p=883853&hilit=MEMS#p883853)
-
-* [Referenced documentation of fix](https://github.com/mpromonet/v4l2rtspserver/issues/94)
-
-### Serial communication with Arduino
-
-In order to use the Raspberry Pi’s serial port, we need to disable getty (the program that displays login screen)
-
-`sudo raspi-config ->  Interfacing Options -> Serial -> "Would you like a login shell to be accessible over serial" = 'No'. Restart`
-
-#### Connection via serial pins
-Connect the Pi GPIO 14 & 15 (tx & rx) to the arduino tx & rx (tx -> rx in both directions!) via a logic level shifter, as the Pi is 3v3 and the arduino is (most likely) 5v.
-
-#### Upload to Arduino over serial pins
-To upload over serial pins, press the reset button on the Arduino at the point that the IDE starts 'uploading' (after compile), otherwise a sync error will display.
-
-### Neopixel
-
-WS1820B support is included via the Pi GPIO pin 12. Unfortunately to support this you must disable audio on the Pi. (see the [discussion](https://github.com/dmt-labs/modular-biped/discussions/19))
-
-```
-sudo vim /boot/config.txt
-#dtparam=audio=on
-```
-
-This is also why the application must be executed with `sudo`
-
-https://learn.adafruit.com/neopixels-on-raspberry-pi/python-usage
+For those interested in creating custom PCBs for the Modular Biped Robot, the repository also includes pre-fabricated PCB designs available in the project's `circuits` folder. These PCBs facilitate the connection between the core components of the robot, ensuring efficient and reliable integration. The gerber files are available to make ordering easy, and the design files are available in Frizing compatible format.

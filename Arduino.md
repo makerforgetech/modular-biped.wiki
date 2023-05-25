@@ -1,0 +1,59 @@
+The default configuration uses an Arduino Pro Mini connected to a custom PCB.
+
+The PCB is designed to connect the Raspberry Pi, Arduino, servos and MPU6050 to the power management board safely. See the [Electronics](../Electronics) section for more information.
+
+# Arduino Sketch
+
+The arduino sketch is designed to run independently of the Raspberry Pi, and is responsible for controlling the servos and reading the MPU6050 and battery voltage.
+
+The connection to the Raspberry Pi is optional, but allows servo positions to be set and the battery voltage to be read as required. In the absence of a connection, the arduino will continue to run the servos and animate the robot indpendently. This is useful if the Raspberry Pi is not available, or if the robot is being used in a 'headless' mode (no pun intented) for demonstration or to prolong battery life.
+
+## Configuration
+
+The `Config.h` file contains the configuration for the arduino sketch. This includes the servo ranges, initialisation positions, and pin assignments. 
+
+The servo ranges are defined in both the `modules/config.py` file and the `arduino_sketch/Config.h` file. These must match your hardware setup.
+
+Once the servos have been initialised, the arduino software prevents the servos to move outside of these ranges. This is to prevent damage to the servos and robot.
+
+## Modules
+
+The arduino sketch is split into modules, each of which is responsible for a specific task. This allows the sketch to be easily extended and modified.
+
+- `arduino_sketch.ino` - The main sketch file. This contains the setup and loop functions, and initialises the modules.
+- `ServoManager.h` - The servo controller module. This is responsible for initialising and controlling the servos.
+- `InverseKinematics.h` - The inverse kinematics module. This is responsible for calculating the servo positions for a given set of angles.
+- `PiConnect.h` - The Raspberry Pi connection module. This is responsible for initialising the serial connection to the Raspberry Pi, and reading and writing data to the serial port.
+- `Order.h` - Required by the PiConnect module.
+- `Config.h` - The configuration file. This contains the servo ranges, initialisation positions, and pin assignments.
+
+### Inverse Kinematics
+
+The IK module is relatively simple, currently only a single axis is calculated (leg height between angle and hip). These values are then updated with offsets to convert the angle calculations to actual servo positions taking into account the range and initial position.
+
+Because of the safety checks in the servo manager, the IK module is not able to move the servos to an invalid position that will damage the robot.
+
+### Pi Connection
+
+In v2 the pi connection used a serial management library. This same library is in place in v3 but is currently not working correctly. This should be resolved shortly.
+
+This module uses the `Order.h` constants to determine the type of data being sent between the arduino and pi and what type of value to expect.
+
+### Battery monitor
+Due to a voltage divider on the custom PCB, the A0 pin of the arduino is fed the current supply voltage from the robot. If this is a battery the value will fluctuate between a min and max range mapped between 0 and 1024 in code.
+
+To utilise the battery monitor in the python software, this range can be updated in the `battery.py` module. See the [Modules](../Software:-Modules) section for more information.
+
+### MPU6050 (accelerometer & gyroscope)
+The custom PCB has support for a MPU6050 accelerometer and gyroscope. This is not currently used in the arduino sketch, but is available for future use.
+
+# Animation
+The arduino sketch is configured to allow random animations to take place in the absense of any serial commands. This includes looking around randomly and adjusting the leg position slightly to compensate.
+
+# Connection via serial pins
+Connect the Pi GPIO 14 & 15 (tx & rx) to the arduino tx & rx (tx -> rx in both directions!) via a logic level shifter, as the Pi is 3v3 and the arduino is (most likely) 5v.
+
+#### Upload to Arduino over serial pins
+The sketch on the arduino can be updated directly from the Raspberry Pi using the Arduino IDE.
+
+To upload over serial pins, press the reset button on the Arduino at the point that the IDE starts 'uploading' (after compile), otherwise a sync error will display.
