@@ -57,3 +57,19 @@ Connect the Pi GPIO 14 & 15 (tx & rx) to the arduino tx & rx (tx -> rx in both d
 The sketch on the arduino can be updated directly from the Raspberry Pi using the Arduino IDE.
 
 To upload over serial pins, press the reset button on the Arduino at the point that the IDE starts 'uploading' (after compile), otherwise a sync error will display.
+
+
+# PCB Layout
+
+A custom PCB has been designed to connect to the Arduino. This is available in the [circuits](https://github.com/dmt-labs/modular-biped/tree/v3/circuits) folder.
+
+![PCB layout](https://github.com/dmt-labs/modular-biped/blob/v3/circuits/v3/body/body_pcb.png)
+
+## Pinout
+
+A0 - Battery voltage (via voltage divider)
+D2-D11 - Servo PWM
+A4 - MPU6050 SDA
+A5 - MPU6050 SCL
+TX - Serial TX (to Pi)
+RX - Serial RX (from Pi)

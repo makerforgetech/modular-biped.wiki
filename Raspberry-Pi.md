@@ -211,9 +211,9 @@ The sketch on the arduino can be updated directly from the Raspberry Pi using th
 
 # PCB Layout
 
-A custom PCB has been designed to connect to the Raspberry Pi. This is available in the circuits folder.
+A custom PCB has been designed to connect to the Raspberry Pi. This is available in the [circuits](https://github.com/dmt-labs/modular-biped/tree/v3/circuits) folder.
 
-![PCB layout](../blob/v3/circuits/v3/body/body_pcb.png)
+![PCB layout](https://github.com/dmt-labs/modular-biped/blob/v3/circuits/v3/head/head_pcb.png)
 
 ## Pinout
 
