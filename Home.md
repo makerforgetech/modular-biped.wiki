@@ -12,6 +12,17 @@ This wiki serves as a comprehensive resource for the development and utilization
 
 The Modular Biped Robot Project is designed to provide a flexible and modular framework for robotics development using Python and C++ on the Raspberry Pi and Arduino platforms. It aims to enable developers, robotics enthusiasts, and curious individuals to experiment, create, and customize their own biped robots. With a range of features and functionalities and the option to add your own easily, the Modular Biped Robot Project offers an exciting opportunity to explore the world of robotics.
 
+## Contents
+
+Please use the navigation below to find the information you need to build the Modular Biped Robot.
+
+1. [Overview](#overview)
+1. [Electronics](../Electronics)
+    1. [Raspberry Pi](../Raspberry-Pi)
+    1. [Arduino](../Arduino)
+1. [Software](../Software)
+    1. [Modules](../Software:-Modules)
+    1. [Adding a module](../Software:-Adding-a-module)
 
 ## Versioning
 

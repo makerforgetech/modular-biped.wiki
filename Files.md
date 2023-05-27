@@ -1,6 +1,29 @@
+
 # Version 3
 
-These files are for the most recent (larger) version of the project, available in OnShape via the links below:
+This project utilises 3D printed parts to assemble the bipedal robot structure. The files for these are available on OnShape, and can be downloaded from there. The links below will take you to the relevant OnShape documents.
+
+OnShape currently offers a free account which can be used to view and download the files. If you wish to edit the files, you will need to create an account and copy the files to your own workspace.
+
+## Bearings and other components
+
+In addition to the 3D printed parts you will need bearings for the joints. The diameter of the bearings has been chosen to assist in availability, as these bearings are commonly available.
+
+Leg and neck pan bearing: 13X 608ZZ Skateboard Bearings ABEC-7 [8 * 22 * 7mm]
+Hip and neck tilt bearings: 6X Mini Ball Bearings 693ZZ Small Double Shielded Bearing [3 * 8 * 4mm]
+
+The rest of the components are assembled using nylon screws and spacers: "M3 Hex Nylon Standoff Spacer Column PCB Fixed Plastic Spacing Screws".
+
+The LED eye is covered  with a single 16mm cabochon, which can be purchased from eBay or other online stores.
+
+Required electronics will be listed in the [Electronics](../Electronics) page.
+
+## Build guide
+
+There is a build guide available on the YouTube channel that covers assembly of the head and leg components.
+
+[Head](https://youtu.be/66SGubPOMCs)
+[Leg](https://youtu.be/5eHr3Pgxeqw)
 
 ## Leg
 * [Leg section](https://cad.onshape.com/documents/46babc57cdef50f20c7ebba6/w/c11c84cb309bf5409ce133af/e/647a417445ee8c7f2ce613f6?renderMode=0&uiState=64678074db4550293037a269) - Holds servos and connects joints. 4 needed per leg
