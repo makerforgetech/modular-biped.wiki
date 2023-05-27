@@ -17,6 +17,7 @@ The Modular Biped Robot Project is designed to provide a flexible and modular fr
 Please use the navigation below to find the information you need to build the Modular Biped Robot.
 
 1. [Overview](#overview)
+1. [Files](../Files)
 1. [Electronics](../Electronics)
     1. [Raspberry Pi](../Raspberry-Pi)
     1. [Arduino](../Arduino)
