@@ -8,7 +8,7 @@ This wiki serves as a comprehensive resource for the development and utilization
 
 ## Overview
 
-[Coming soon - Image of current version]
+![Full project (front view)](https://github.com/dmt-labs/modular-biped/blob/v3/images/full_project_front_thumb.jpg)
 
 The Modular Biped Robot Project is designed to provide a flexible and modular framework for robotics development using Python and C++ on the Raspberry Pi and Arduino platforms. It aims to enable developers, robotics enthusiasts, and curious individuals to experiment, create, and customize their own biped robots. With a range of features and functionalities and the option to add your own easily, the Modular Biped Robot Project offers an exciting opportunity to explore the world of robotics.
 

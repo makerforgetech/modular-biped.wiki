@@ -67,9 +67,9 @@ A custom PCB has been designed to connect to the Arduino. This is available in t
 
 ## Pinout
 
-A0 - Battery voltage (via voltage divider)
-D2-D11 - Servo PWM
-A4 - MPU6050 SDA
-A5 - MPU6050 SCL
-TX - Serial TX (to Pi)
-RX - Serial RX (from Pi)
+- A0 - Battery voltage (via voltage divider)
+- D2-D11 - Servo PWM
+- A4 - MPU6050 SDA
+- A5 - MPU6050 SCL
+- TX - Serial TX (to Pi)
+- RX - Serial RX (from Pi)
