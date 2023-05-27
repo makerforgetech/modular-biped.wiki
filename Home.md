@@ -21,9 +21,9 @@ Please use the navigation below to find the information you need to build the Mo
 1. [Electronics](./Electronics)
     1. [Raspberry Pi](./Raspberry-Pi)
     1. [Arduino](./Arduino)
-1. [Software](./Software)
+1. Software
     1. [Modules](./Software:-Modules)
-    1. [Adding a module](./Software:-Adding-a-module)
+    1. [Adding a module](./Software:-Creating-a-module)
 
 ## Versioning
 
