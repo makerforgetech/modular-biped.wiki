@@ -35,8 +35,8 @@ The current development is ongoing on version 3. This documentation is exclusive
 
 ## Contributions and Discussions
 
-We encourage active participation, contributions, and discussions from the Modular Biped Robot community. If you have any questions, ideas, suggestions, or would like to share your experiences, you can join our [GitHub Discussions](../../discussions) section dedicated to the project. It's a great place to engage with other community members, exchange knowledge, and collaborate on the development of biped robotics.
+We encourage active participation, contributions, and discussions from the Modular Biped Robot community. If you have any questions, ideas, suggestions, or would like to share your experiences, you can join our [GitHub Discussions](../discussions) section dedicated to the project. It's a great place to engage with other community members, exchange knowledge, and collaborate on the development of biped robotics.
 
-Read more here: [Community](../Community)
+Read more here: [Community](../discussions/17)
 
 We look forward to your participation and the exciting advancements we can achieve together in the field of modular biped robots!

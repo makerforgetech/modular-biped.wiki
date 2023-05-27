@@ -27,8 +27,8 @@ Broadly speaking, the project requires the following components:
 
 # PCBs
 
-See the [Arduino](../Arduino) page for details on the Arduino PCB pinout.
-See the [Raspberry Pi](../Raspberry-Pi) page for details on the Raspberry Pi PCB pinout [coming soon].
+See the [Arduino](./Arduino) page for details on the Arduino PCB pinout.
+See the [Raspberry Pi](./Raspberry-Pi) page for details on the Raspberry Pi PCB pinout [coming soon].
 
 The PCBs can be ordered and printed by uploading the gerber files to an appropriate PCB printing service.
 

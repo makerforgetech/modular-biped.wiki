@@ -40,7 +40,7 @@ Once the servos have been initialised, the arduino software prevents the servos 
 
 Important: this does not apply to the initialisation positions, so be careful which values you set here.
 
-For more information see the [Arduino](../Arduino) page.
+For more information see the [Arduino](./Arduino) page.
 
 ## Running
 ```
@@ -207,7 +207,7 @@ Connect the Pi GPIO 14 & 15 (tx & rx) to the arduino tx & rx (tx -> rx in both d
 
 #### Upload to Arduino over serial pins
 
-The sketch on the arduino can be updated directly from the Raspberry Pi using the Arduino IDE. For more information see the [Arduino](../Arduino) page.
+The sketch on the arduino can be updated directly from the Raspberry Pi using the Arduino IDE. For more information see the [Arduino](./Arduino) page.
 
 # PCB Layout
 
@@ -217,7 +217,7 @@ A custom PCB has been designed to connect to the Raspberry Pi. This is available
 
 ## Pinout
 
-The following shows the pins in use on the Raspberry Pi using the custom PCB. See the [wiki](../Software:-Modules) for more information on the features.
+The following shows the pins in use on the Raspberry Pi using the custom PCB. See the [wiki](./Software:-Modules) for more information on the features.
 
 ```
    LLC+MEMS - 3V3  (1) (2)  5V - Power
@@ -243,4 +243,4 @@ Shutdown - GPIO26 (37) (38) GPIO20 - MEMS
 ```
 
 # Problems?
-This project is a work in progress. If you have issues or questions please raise an [issue](../../issues) on github and myself or one of the contributors can help.
+This project is a work in progress. If you have issues or questions please raise an [issue](../issues) on github and myself or one of the contributors can help.

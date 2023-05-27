@@ -1,6 +1,6 @@
 The default configuration uses an Arduino Pro Mini connected to a custom PCB.
 
-The PCB is designed to connect the Raspberry Pi, Arduino, servos and MPU6050 to the power management board safely. See the [Electronics](../Electronics) section for more information.
+The PCB is designed to connect the Raspberry Pi, Arduino, servos and MPU6050 to the power management board safely. See the [Electronics](./Electronics) section for more information.
 
 # Arduino Sketch
 
@@ -42,7 +42,7 @@ This module uses the `Order.h` constants to determine the type of data being sen
 ### Battery monitor
 Due to a voltage divider on the custom PCB, the A0 pin of the arduino is fed the current supply voltage from the robot. If this is a battery the value will fluctuate between a min and max range mapped between 0 and 1024 in code.
 
-To utilise the battery monitor in the python software, this range can be updated in the `battery.py` module. See the [Modules](../Software:-Modules) section for more information.
+To utilise the battery monitor in the python software, this range can be updated in the `battery.py` module. See the [Modules](./Software:-Modules) section for more information.
 
 ### MPU6050 (accelerometer & gyroscope)
 The custom PCB has support for a MPU6050 accelerometer and gyroscope. This is not currently used in the arduino sketch, but is available for future use.

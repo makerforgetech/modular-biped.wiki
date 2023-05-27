@@ -16,7 +16,7 @@ The rest of the components are assembled using nylon screws and spacers: "M3 Hex
 
 The LED eye is covered  with a single 16mm cabochon, which can be purchased from eBay or other online stores.
 
-Required electronics will be listed in the [Electronics](../Electronics) page.
+Required electronics will be listed in the [Electronics](./Electronics) page.
 
 ## Build guide
 
