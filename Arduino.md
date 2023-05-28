@@ -73,3 +73,7 @@ A custom PCB has been designed to connect to the Arduino. This is available in t
 - A5 - MPU6050 SCL
 - TX - Serial TX (to Pi)
 - RX - Serial RX (from Pi)
+- Power (labeled with 5v), input of 5v power supply (bottom pin), ground (middle pin) and the input voltage (top pin) from the battery or power source.
+- Bridge - Two pins that connect the 5v power rail to the Arduino's RAW pin. This allows the Arduino to be powered from the 5v rail, or from the USB port if the bridge is disconnected.
+- OUT - For the external voltage monitor component. Outputs the input voltage (top pin) and ground (bottom pin).
+- Pi - Passes input voltage (NOT 5V!) and serial connection to the pi. Pins from top to bottom: Arduino TX, Arduino RX, GND, VIN.
