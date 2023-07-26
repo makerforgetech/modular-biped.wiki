@@ -94,14 +94,16 @@ subprocess.call(['shutdown', '-h', 'now'], shell=False)
 
 ### Neopixel
 
-WS1820B support is included via the Pi GPIO pin 12. Unfortunately to support this you must disable audio on the Pi. (see the [discussion](https://github.com/dmt-labs/modular-biped/discussions/19))
+WS1820B support is included via the Pi GPIO pin 12. Unfortunately this blocks audio output. (see the [discussion](https://github.com/dmt-labs/modular-biped/discussions/19))
 
 ```
 sudo vim /boot/config.txt
 #dtparam=audio=on
 ```
 
-This is also why the application must be executed with `sudo`
+The application must be executed with `sudo` if neopixels are used. 
+
+For these reasons the Neopixel eye is being replaced with an RGB alternative.
 
 https://learn.adafruit.com/neopixels-on-raspberry-pi/python-usage
 
@@ -124,6 +126,11 @@ Mic LRCL to BCM 19 (pin 35)
 https://learn.adafruit.com/adafruit-i2s-mems-microphone-breakout/raspberry-pi-wiring-test
 
 
+```
+sudo apt-get -y update
+sudo apt-get -y upgrade
+```
+Reboot
 ```
 cd ~
 sudo pip3 install --upgrade adafruit-python-shell
@@ -155,6 +162,7 @@ To support voice recognition on the MEMS microphone(s) the following configurati
 `sudo apt-get install ladspa-sdk`
 
 Create `/etc/asound.conf` with the following content:
+(On the line `slave.pcm "plughw:0"`, replace the `0` with the index of your card from `arecord -l`)
 
 ``` 
 pcm.pluglp {
@@ -182,13 +190,14 @@ pcm.lp {
 }
 ```
 
-This enables the device 'lp' to be referenced in voice recognition. Shown with index `18` in the example below.
+This enables the device 'lp' to be referenced in voice recognition. Shown with index `18` in the example below. Note: The module will automatically detect the device with the name `lp` and use the correct index.
 
 Sample rate should also be set to `16000`
 
 `mic = sr.Microphone(device_index=18, sample_rate=16000)`
 
 References: 
+* [Configuration Guide Video](https://youtu.be/IwcC8rMnqFE)
 
 * [MEMS Microphone Installation Guide](https://learn.adafruit.com/adafruit-i2s-mems-microphone-breakout/raspberry-pi-wiring-test)
 
