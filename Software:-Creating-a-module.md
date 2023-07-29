@@ -36,6 +36,37 @@ class Sensor:
 
 This shows the basic structure of the module.
 
+
+**Creating a module**
+- Create the python module
+- Create a corresponding `.yaml` file in the `config` directory.
+- Populate the file with your module configuration parameters
+- Add a `docs` section that includes the following:
+  - `description` of the module
+  - `events` including `pub` and `sub` with details of published and subscribed events
+```
+module_name:
+    pin: 12 #This must be the name of the pin parameter if present
+    something_else: value 
+    docs:
+      description: "Your module description"
+      events:
+        sub:
+          - eventtopic:
+              description: "Description of event."
+              args:
+                - name: type
+        pub:
+          - eventtopic:
+              description: "Description of event."
+              args:
+                - name: type
+```
+
+The `config.py` script will import all yaml files in this directory and merge them into a single config, accessible via `Config.get([module], [parameter])`. Ensure that your name does not conflict with other existing modules.
+
+
+
 ## Module interaction
 
 The main interaction between the module and the program's `main.py` file, and between modules, is via events. This removes any dependencies on other modules and allows all modules to have the potential to interact.

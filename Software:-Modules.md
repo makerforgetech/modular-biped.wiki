@@ -74,3 +74,10 @@ sudo vim /boot/config.txt
 This is also why the application must be executed with `sudo`
 
 https://learn.adafruit.com/neopixels-on-raspberry-pi/python-usage
+
+**Live Translation**
+The live translation module `translation.py` allows live translation of logs and TTS output via google translate.
+
+Call `translate.request(msg)` and optionally specify the source and destination languages.
+
+The `config/translation.yml` specifies the default languages.
