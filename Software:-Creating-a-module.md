@@ -37,7 +37,7 @@ class Sensor:
 This shows the basic structure of the module.
 
 
-**Creating a module**
+## Creating the module config
 - Create the python module
 - Create a corresponding `.yaml` file in the `config` directory.
 - Populate the file with your module configuration parameters
