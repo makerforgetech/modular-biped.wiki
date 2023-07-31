@@ -64,14 +64,11 @@ In order to use the Raspberry Pi’s serial port, we need to disable getty (the 
 
 # Neopixel
 
-WS1820B support is included via the Pi GPIO pin 12. Unfortunately to support this you must disable audio on the Pi. (see the [discussion](https://github.com/dmt-labs/modular-biped/discussions/19)). For this reason we are migrating neopixel support towards using an i2c to neopixel driver [example](https://learn.adafruit.com/adafruit-neodriver-i2c-to-neopixel-driver/overview)
+## Neopixel driver module
+WS1820B support is included via the Pi GPIO pin 12. Unfortunately to support this you must disable audio on the Pi. (see the [discussion](https://github.com/dmt-labs/modular-biped/discussions/19)). For this reason we support neopixels using an i2c to neopixel driver [example](https://learn.adafruit.com/adafruit-neodriver-i2c-to-neopixel-driver/overview)
 
-```
-sudo vim /boot/config.txt
-#dtparam=audio=on
-```
-
-This is also why the application must be executed with `sudo`
+## Neopixel direct
+If you would like to use neopixels without the driver (and without audio output), set the pin in the config to `12` and set `i2c` to `False`. The application must also be executed with `sudo`
 
 https://learn.adafruit.com/neopixels-on-raspberry-pi/python-usage
 
@@ -81,3 +78,13 @@ The live translation module `translation.py` allows live translation of logs and
 Call `translate.request(msg)` and optionally specify the source and destination languages.
 
 The `config/translation.yml` specifies the default languages.
+
+# Text to Speech
+
+Using a speaker module connected to the headphone output [Example](https://thepihut.com/products/adafruit-stemma-speaker-plug-and-play-audio-amplifier-ada3885?variant=30679065985086) you can enable text-to-speech.
+
+Enable the module then fire a `tts` event with a `msg` text value. This will be output as audio. Live translate is also integrated with this feature.
+
+```
+pub.sendMessage('tts', msg='This is a test')
+```
