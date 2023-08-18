@@ -12,6 +12,8 @@ In addition to the 3D printed parts you will need bearings for the joints. The d
 Leg and neck pan bearing: 13X 608ZZ Skateboard Bearings ABEC-7 [8 * 22 * 7mm]
 Hip and neck tilt bearings: 6X Mini Ball Bearings 693ZZ Small Double Shielded Bearing [3 * 8 * 4mm]
 
+In addition, 6X 7.5mm diameter bolts (with nuts) should be used to assemble the legs, minimum length of 45mm.
+
 The rest of the components are assembled using nylon screws and spacers: "M3 Hex Nylon Standoff Spacer Column PCB Fixed Plastic Spacing Screws".
 
 The LED eye is covered  with a single 16mm cabochon, which can be purchased from eBay or other online stores.
