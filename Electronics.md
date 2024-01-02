@@ -2,13 +2,13 @@
 
 The project attempts to modularise the various electronic elements to allow each to be modified or upgraded depending on your specific requirements.
 
-Broadly speaking, the project requires the following components:
-- A power source and switch. I use a USB-C PD that allows the selection of input voltage. As I also have 3 18650 batteries connected, my switch allows me to select between the two power sources.
-- Two buck converters (DC-DC) to step down the voltage to 5V for the Pi and for the arduino / servos. Separate buck converters are used to allow the Pi to be disconnected and powered independently, and to minimise any interference between the two systems.
-- An Arduino Pro Mini with custom PCB to control the servos.
-  - 9 SG9010 servos for the legs
-  - 2 MG92B servos for the neck and head
-  - An MPU6050 accelerometer / gyroscope (optional- used to balance the robot)
+Broadly speaking, the project requires the following components. I have included some example amazon listings, but please shop around for the best price or availability, or buy local if you can.
+- A power source and switch. I use a [USB-C PD](https://www.amazon.co.uk/Detector-Regulator-Terminal-Notebook-Removable/dp/B0BLN9DBVN/ref=sr_1_3?crid=2AU80O136Q8ZA&keywords=usb+c+pd+module&qid=1692031854&sprefix=usbc+pd+module%2Caps%2C85&sr=8-3) that allows the selection of input voltage. As I also have 3 18650 batteries connected, my switch allows me to select between the two power sources.
+- Two [buck converters](https://www.amazon.co.uk/TECNOIOT-XL4005-Adjustable-Lithium-Charger/dp/B07KFNN5WX/ref=sr_1_3?crid=2HNVFKVX5D7PP&keywords=XL4005&qid=1692031897&sprefix=xl4005%2Caps%2C83&sr=8-3) (DC-DC) to step down the voltage to 5V for the Pi and for the arduino / servos. Separate buck converters are used to allow the Pi to be disconnected and powered independently, and to minimise any interference between the two systems.
+- An [Arduino Pro Mini](https://www.amazon.co.uk/Fasizi-Enhancement-16MHz-Arduino-Module/dp/B09Z29T62F/ref=sr_1_3?crid=31ELO7XTU45C7&keywords=arduino+pro+mini+5v&qid=1692031936&sprefix=arduino+pro+mini+5v%2Caps%2C85&sr=8-3) with custom PCB to control the servos.
+  - 9 [SG5010](https://www.amazon.co.uk/goods4less-BPSCP-155-MC02062-IT/dp/B01EK8OL3E/ref=sr_1_6?crid=10OL03426FAY7&keywords=SG5010&qid=1692031721&sprefix=sg5%2Caps%2C139&sr=8-6) servos for the legs
+  - 2 TowerPro MG92B servos for the neck and head
+  - An [MPU6050](https://www.amazon.co.uk/AZDelivery-MPU-6050-Gyroscope-Accelerometer-including/dp/B07TKLYBD6/ref=sr_1_1_sspa?crid=2BA5V6I1O7SIH&keywords=GY-521&qid=1692031793&sprefix=gy-521%2Caps%2C103&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1) accelerometer / gyroscope (optional- used to balance the robot)
   - 2 resistors for the voltage divider. (optional - only used for the battery monitor)
 - A Raspberry Pi 3B+ with custom PCB to control the related components.
   - A camera module. Mine uses a wide angle lens (used for vision input)

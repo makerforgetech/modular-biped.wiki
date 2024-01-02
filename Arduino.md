@@ -53,7 +53,18 @@ Due to a voltage divider on the custom PCB, the A0 pin of the arduino is fed the
 To utilise the battery monitor in the python software, this range can be updated in the `battery.py` module. See the [Modules](./Software:-Modules) section for more information.
 
 ### MPU6050 (accelerometer & gyroscope)
-The custom PCB has support for a MPU6050 accelerometer and gyroscope. This is not currently used in the arduino sketch, but is available for future use.
+The MPU6050 support enhances the capabilities of the project by incorporating the MPU6050 sensor. This feature provides the ability to integrate motion sensing and orientation detection into the sketch, enabling a wide range of possibilities for balance improvements.
+
+Getting Started:
+In the sketch's Config.h file, developers have the flexibility to enable or disable the feature by commenting out the MPU6050_ENABLED option (enabled by default). The MPU6050 can be connected in the custom PCB below the arduino using the i2c interface.
+
+Debugging: For easy debugging and visualization, developers can enable the serial plotter by using the MPU6050_DEBUG option. This enables real-time monitoring of sensor data, aiding in fine-tuning and optimization.
+
+Functionality and Usage:
+The current version of the MPU6050 Support feature primarily focuses on utilizing the pitch value for balance-related applications. However, it is important to note that a roll value is also generated, hinting at the potential for expanded functionalities in future releases.
+
+The core functionality of the feature involves the continuous operation of the MPU6050 sensor, which tracks motion and orientation. By integrating this data into the Arduino loop, the feature automatically compensates for any tilting by adjusting hip offset and moving servos. 
+
 
 # Animation
 The arduino sketch is configured to allow random animations to take place in the absense of any serial commands. This includes looking around randomly and adjusting the leg position slightly to compensate.
