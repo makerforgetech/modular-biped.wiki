@@ -16,6 +16,14 @@ The servo ranges are defined in both the `modules/config.py` file and the `ardui
 
 Once the servos have been initialised, the arduino software prevents the servos to move outside of these ranges. This is to prevent damage to the servos and robot.
 
+# Required libraries
+Can be installed via the arduino IDE:
+
+- Servo
+- ServoEasing
+- Adafruit_MPU6050
+
+
 ## Modules
 
 The arduino sketch is split into modules, each of which is responsible for a specific task. This allows the sketch to be easily extended and modified.
