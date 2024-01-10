@@ -1,3 +1,15 @@
+This project utilises 3D printed parts to assemble the bipedal robot structure. The files for these are available on OnShape, and can be downloaded from there. The links below will take you to the relevant OnShape documents.
+
+OnShape currently offers a free account which can be used to view and download the files. If you wish to edit the files, you will need to create an account and copy the files to your own workspace.
+
+# Version 4
+
+There is a video series on the progress integrating the new Raspberry Pi 5:
+[Pi 5 Build Logs](https://www.youtube.com/playlist?list=PL_ua9QbuRTv4hSXOWlezwGkKHAmydy9SN)
+
+Version 4 utilises the same files from Version 3 with the exception of the following:
+
+* [Head v4](https://cad.onshape.com/documents/2ff2b42ab754d3580a946425/w/3232eb421d270cc65bbd5055/e/6669b5a071858383fde77b3c) - This is the current version to accommodate the Raspberry Pi 5 and new custom PCB. This is a work in progress so expect changes.
 
 # Version 3
 
@@ -25,7 +37,9 @@ Required electronics will be listed in the [Electronics](./Electronics) page.
 There is a build guide available on the YouTube channel that covers assembly of the head and leg components.
 
 [Head](https://youtu.be/66SGubPOMCs)
+
 [Leg](https://youtu.be/5eHr3Pgxeqw)
+
 
 ## Leg
 * [Leg section](https://cad.onshape.com/documents/46babc57cdef50f20c7ebba6/w/c11c84cb309bf5409ce133af/e/647a417445ee8c7f2ce613f6?renderMode=0&uiState=64678074db4550293037a269) - Holds servos and connects joints. 4 needed per leg
