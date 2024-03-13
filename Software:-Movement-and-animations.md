@@ -1,18 +1,22 @@
 # Introduction
 
-The movement of the leg and neck servos is managed directly by the Arduino. The range of each servo is defined in code and can be callibrated manually.
+The movement of the leg and neck servos is managed directly by the Arduino. The range of each servo is defined in code and can be callibrated manually. See the [MakerForge.tech post](https://www.makerforge.tech/posts/biped-servo-calibration/) and video for more information.
 
-The Arduino can assume complete control of the robot's movement, or can receive instructions via serial from the Pi or other SBC.
+The Arduino sketch includes basic inverse kinematics to calculate the leg height and also integrates with an MPU6050 inertial measurement unit (IMU) to balance the relative angle of the body. These aspects are also controlled directly by the Arduino when needed.
 
-# Sending Instructions Over Serial
+The Arduino can assume complete control of the robot's movement to trigger random movement and animation, or can receive instructions via serial from the Raspberry Pi or other single board computer (SBC).
+
+# Raspberry Pi Controlled Movement
+
+The Raspberry Pi can assume temporary control of the servos by issuing instructions over serial.
 
 In order to send instructions to the Arduino for movement, the Raspberry Pi utilises the `robust_serial` library wrapped in a custom module located within `modules/arduinoserial.py`.
 
-[Arduino Serial Module](https://github.com/makerforgetech/modular-biped/blob/develop/modules/arduinoserial.py)
+[Ref: Arduino Serial Module](https://github.com/makerforgetech/modular-biped/blob/develop/modules/arduinoserial.py)
 
-To make this easier to interact with, the wrapper pubsub topics `servo:[identifier]:mvabs` and `servo:[identifier]:mv` can be used for absolute and relative servo positioning respectively.
+However, the default approach to managing servos is using the `Servo` module which subscribes to the pubsub topics `servo:[identifier]:mvabs` and `servo:[identifier]:mv` for absolute and relative servo positioning respectively.
 
-[Servo Module](https://github.com/makerforgetech/modular-biped/blob/develop/modules/actuators/servo.py)
+[Ref: Servo Module](https://github.com/makerforgetech/modular-biped/blob/develop/modules/actuators/servo.py)
 
 `pub.sendMessage('servo:[identifier]:mvabs', percentage)`: Move servo `[identifer]` to an absolute position (0 - 100)
 `pub.sendMessage('servo:[identifier]:mv', percentage)`: Move servo `[identifer]` to a position relative to the current position (0 - 100)
@@ -33,7 +37,7 @@ servos:
     pan: { id: 7, pin: 3, range: [30, 150], start: 50 }
 ```
 
-[Servo Config](https://github.com/makerforgetech/modular-biped/blob/develop/config/servos.yml)
+[Ref: Servo Config](https://github.com/makerforgetech/modular-biped/blob/develop/config/servos.yml)
 
 For example, the above can be used to manage precise servo movement, such as object tracking:
 
@@ -41,6 +45,8 @@ For example, the above can be used to manage precise servo movement, such as obj
 `pub.sendMessage('servo:tilt:mv', percentage=[amount])`
 
 This approach delegates pin management, servo identification and range management to the configuration file.
+
+(Note that the range and start position should match the values programmed in the Arduino sketch.)
 
 # Animations
 
@@ -52,33 +58,7 @@ Each animation is stored in the `animations` directly, simply pass the name of t
 
 [Directory of Animations](https://github.com/makerforgetech/modular-biped/tree/develop/animations)
 
-[Animation Module](https://github.com/makerforgetech/modular-biped/blob/develop/modules/animate.py)
-
-# Servo control via ArduinoSerial
-
-The Servo module utilises the [ArduinoSerial](https://github.com/makerforgetech/modular-biped/blob/develop/modules/arduinoserial.py) module to send instructions to the Arduino.
-
-When initialised, the ArduinoSerial module allows data to be sent to the Arduino via serial, using the pubsub topic `serial`, passing an identifier and message:
-
-`pub.sendMessage('serial', type, identifier, message)`
-
-Note: The Servo module maps the identifier to an ID automatically. If interacting with the servos directly via the `serial` topic this must be done manually. The identifier is not the pin, the mapping to pin from ID takes place in the Arduino ServoManager sketch.
-
-## Message types
-
-The following types are possible:
-
-- `ArduinoSerial.DEVICE_SERVO`: Instructions for servo movement
-- `ArduinoSerial.DEVICE_SERVO_READ`: Instructions for servo movement, relative to current position.
-- `ArduinoSerial.DEVICE_PIN`: Instruction to change pin value
-- `ArduinoSerial.DEVICE_PIN_READ`: Read pin value (such as battery voltage)
-- `ArduinoSerial.DEVICE_LED`: Instructions for neopixels connected to the Arduino (not currently in use)
-
-## Servo Movement
-
-When a servo type is passed (either absolute or relative), the identifier should include the identifier of the servo or list of identifiers to move.
-
-The message should then be a value between 0 and 100 representing the percentage value (or change, if relative) of the servo.
+[Ref: Animation Module](https://github.com/makerforgetech/modular-biped/blob/develop/modules/animate.py)
 
 # Examples
 
@@ -131,3 +111,29 @@ sleep(2)
 pub.sendMessage('animate', action='sit')
 sleep(2)
 ```
+
+# ArduinoSerial
+
+The Servo module should be used to send servo instructions, but the option exists to bypass this module and utilise the [ArduinoSerial](https://github.com/makerforgetech/modular-biped/blob/develop/modules/arduinoserial.py) module to send instructions to the Arduino directly.
+
+When initialised, the ArduinoSerial module allows data to be sent to the Arduino via serial, using the pubsub topic `serial`, passing an identifier and message:
+
+`pub.sendMessage('serial', type, identifier, message)`
+
+Note: The Servo module maps the identifier to an ID automatically. If interacting with the servos directly via the `serial` topic this must be done manually. The identifier is not the pin, the mapping to pin from ID takes place in the Arduino ServoManager sketch.
+
+## Message types
+
+The following types are possible:
+
+- `ArduinoSerial.DEVICE_SERVO`: Instructions for servo movement
+- `ArduinoSerial.DEVICE_SERVO_READ`: Instructions for servo movement, relative to current position.
+- `ArduinoSerial.DEVICE_PIN`: Instruction to change pin value
+- `ArduinoSerial.DEVICE_PIN_READ`: Read pin value (such as battery voltage)
+- `ArduinoSerial.DEVICE_LED`: Instructions for neopixels connected to the Arduino (not currently in use)
+
+## Servo Movement
+
+When a servo type is passed (either absolute or relative), the identifier should include the identifier of the servo or list of identifiers to move.
+
+The message should then be a value between 0 and 100 representing the percentage value (or change, if relative) of the servo.
