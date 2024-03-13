@@ -64,6 +64,7 @@ Each animation is stored in the `animations` directly, simply pass the name of t
 
 ```
 from pubsub import pub
+from time import sleep
 from modules.config import Config
 from modules.arduinoserial import ArduinoSerial
 from modules.actuators.servo import Servo
@@ -81,35 +82,47 @@ for key in servo_conf:
     servos[key] = Servo(s['pin'], key, s['range'], s['id'], start_pos=s['start'])
 
 # Head
-# Full Left
-pub.sendMessage('servo:pan:mvabs', percentage=0)
-sleep(2)
+print('Moving')
 # Full Right
+pub.sendMessage('servo:pan:mvabs', percentage=0)
+sleep(5)
+# Full Left
 pub.sendMessage('servo:pan:mvabs', percentage=100)
-sleep(2)
+sleep(5)
 # Center
 pub.sendMessage('servo:pan:mvabs', percentage=50)
-sleep(2)
-# Up
-pub.sendMessage('servo:tilt:mvabs', percentage=100)
-sleep(2)
+sleep(5)
 # Down
+pub.sendMessage('servo:tilt:mvabs', percentage=100)
+sleep(5)
+# Up
 pub.sendMessage('servo:tilt:mvabs', percentage=0)
-sleep(2)
+sleep(5)
+# Down a little
+pub.sendMessage('servo:tilt:mv', percentage=10)
+sleep(1)
+# Down a little more
+pub.sendMessage('servo:tilt:mv', percentage=10)
+sleep(1)
+# Down a little more
+pub.sendMessage('servo:tilt:mv', percentage=10)
+sleep(1)
 # Center
 pub.sendMessage('servo:tilt:mvabs', percentage=50)
-sleep(2)
+sleep(5)
 # Shake Head
 pub.sendMessage('animate', action='head_shake')
-sleep(2)
+sleep(5)
 
 # Legs
 # Stand
 pub.sendMessage('animate', action='stand')
-sleep(2)
+# sleep(2)
 # Sit
-pub.sendMessage('animate', action='sit')
+# pub.sendMessage('animate', action='sit')
 sleep(2)
+
+print('Done')
 ```
 
 # ArduinoSerial
