@@ -11,6 +11,8 @@ Version 4 utilises the same files from Version 3 with the exception of the follo
 
 * [Head v4](https://cad.onshape.com/documents/2ff2b42ab754d3580a946425/w/3232eb421d270cc65bbd5055/e/6669b5a071858383fde77b3c) - This is the current version to accommodate the Raspberry Pi 5 and new custom PCB.
 
+* [Leg v4](https://cad.onshape.com/documents/d0bb4171e835cc48fa703b2a/w/eca89ef3de77390d65a160cd/e/d1c771da49dd5adf32169eb6) - Includes a better version of the leg joint with variables that can be used to adjust the size around different servos.
+
 # Version 3
 
 This project utilises 3D printed parts to assemble the bipedal robot structure. The files for these are available on OnShape, and can be downloaded from there. The links below will take you to the relevant OnShape documents.
