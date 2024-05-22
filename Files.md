@@ -9,7 +9,7 @@ There is a video series on the progress integrating the new Raspberry Pi 5:
 
 Version 4 utilises the same files from Version 3 with the exception of the following:
 
-* [Head v4](https://cad.onshape.com/documents/2ff2b42ab754d3580a946425/w/3232eb421d270cc65bbd5055/e/6669b5a071858383fde77b3c) - This is the current version to accommodate the Raspberry Pi 5 and new custom PCB. This is a work in progress so expect changes.
+* [Head v4](https://cad.onshape.com/documents/2ff2b42ab754d3580a946425/w/3232eb421d270cc65bbd5055/e/6669b5a071858383fde77b3c) - This is the current version to accommodate the Raspberry Pi 5 and new custom PCB.
 
 # Version 3
 

@@ -7,32 +7,30 @@ Broadly speaking, the project requires the following components. I have included
 - Two [buck converters](https://www.amazon.co.uk/TECNOIOT-XL4005-Adjustable-Lithium-Charger/dp/B07KFNN5WX/ref=sr_1_3?crid=2HNVFKVX5D7PP&keywords=XL4005&qid=1692031897&sprefix=xl4005%2Caps%2C83&sr=8-3) (DC-DC) to step down the voltage to 5V for the Pi and for the arduino / servos. Separate buck converters are used to allow the Pi to be disconnected and powered independently, and to minimise any interference between the two systems.
 - An [Arduino Pro Mini](https://www.amazon.co.uk/Fasizi-Enhancement-16MHz-Arduino-Module/dp/B09Z29T62F/ref=sr_1_3?crid=31ELO7XTU45C7&keywords=arduino+pro+mini+5v&qid=1692031936&sprefix=arduino+pro+mini+5v%2Caps%2C85&sr=8-3) with custom PCB to control the servos.
   - 9 [SG5010](https://www.amazon.co.uk/goods4less-BPSCP-155-MC02062-IT/dp/B01EK8OL3E/ref=sr_1_6?crid=10OL03426FAY7&keywords=SG5010&qid=1692031721&sprefix=sg5%2Caps%2C139&sr=8-6) servos for the legs
-  - 2 TowerPro MG92B servos for the neck and head
+  - 2 TowerPro MG92B servos for the neck and head + an additional servo for the ear.
   - An [MPU6050](https://www.amazon.co.uk/AZDelivery-MPU-6050-Gyroscope-Accelerometer-including/dp/B07TKLYBD6/ref=sr_1_1_sspa?crid=2BA5V6I1O7SIH&keywords=GY-521&qid=1692031793&sprefix=gy-521%2Caps%2C103&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1) accelerometer / gyroscope (optional- used to balance the robot)
   - 2 resistors for the voltage divider. (optional - only used for the battery monitor)
-- A Raspberry Pi 3B+ with custom PCB to control the related components.
+  - A Raspberry Pi with custom PCB to control the related components.
   - A camera module. Mine uses a wide angle lens (used for vision input)
   - A buzzer (used for audio output)
-  - A momentary push button to signal a shutdown of the Pi.
   - A neopixel LED ring for the eye
   - A logic level converter to allow the Pi to communicate with the Arduino and neopixels.
   - A microwave sensor to detect movement. (RCWL-0516)
-  - A coral TPU accelerator for the Pi. (optional but recommended).
-  - 2x MEMS I2S microphones (SPH0645)
-
-
-# Schematics
-
-[Coming soon]
+  - A coral TPU accelerator for the Pi. (optional but recommended for Pi 3).
+  - A MEMS I2S microphones (SPH0645)
+  - SK6812 neopixels for the head PCB 
 
 # PCBs
 
 See the [Arduino](./Arduino) page for details on the Arduino PCB pinout.
-See the [Raspberry Pi](./Raspberry-Pi) page for details on the Raspberry Pi PCB pinout [coming soon].
+See the [Raspberry Pi](./Raspberry-Pi) page for details on the Raspberry Pi PCB pinout.
 
 The PCBs can be ordered and printed by uploading the gerber files to an appropriate PCB printing service.
 
+See this discussion for more information on the head PCB: https://github.com/makerforgetech/modular-biped/discussions/64
+
 ## Headers and connections
+
 All generic headers use a standard spacing (2.54MM). This is compatible with Dupont or JST XH connectors as well as many others.
 
 I recommend using JST connectors where swapping the polarity would damage components (everywhere except the servos).
