@@ -192,11 +192,28 @@ pcm.lp {
 }
 ```
 
-This enables the device 'lp' to be referenced in voice recognition. Shown with index `18` in the example below. Note: The module will automatically detect the device with the name `lp` and use the correct index.
+This enables the device 'lp' or 'pluglp' to be referenced in voice recognition. Shown with index `18` in the example below. Note: The module will automatically detect the device with the name `lp` or `pluglp` and use the correct index.
 
 Sample rate should also be set to `16000`
 
 `mic = sr.Microphone(device_index=18, sample_rate=16000)`
+
+I would also advise setting the default device to pluglp:
+
+```
+sudo vim /etc/asound.conf
+
+```
+then modify slave.pcm within the pcm.!default entry:
+
+```
+pcm.!default {
+    type    plug
+    slave.pcm   "pluglp"
+}
+```
+
+And save. This allows the MEMS microphone to be used as the default mic.
 
 References: 
 * [Configuration Guide Video](https://youtu.be/IwcC8rMnqFE)
