@@ -47,6 +47,7 @@ We look forward to your participation and the exciting advancements we can achie
 
 | **Item**                           | **Quantity** | **Description**                                                   | **Notes**                                                                                                                                           |
 |-------------------------------------|--------------|-------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
+| **3D Prints**         | MANY            | Files are available via OnShape for printing                           | 
 | **Power Source and Switch**         | 1            | USB-C PD power source & selector switch                           | Allows selection between USB-C PD and 18650 batteries.                                                                                               |
 | **18650 Batteries**                 | 3            | 18650 rechargeable lithium batteries                              | Connected in parallel with USB-C PD power source.                                                                                                    |
 | **Buck Converters (DC-DC)**         | 2            | Buck converter modules                                            | Steps down voltage to 5V, one for Raspberry Pi, another for Arduino and servos.                                                                      |
