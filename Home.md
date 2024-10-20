@@ -17,6 +17,7 @@ The Modular Biped Robot Project is designed to provide a flexible and modular fr
 Please use the navigation below to find the information you need to build the Modular Biped Robot.
 
 1. [Overview](#overview)
+1. [BOM](#bill-of-materials-bom)
 1. [Files](./Files)
 1. [Electronics](./Electronics)
     1. [Raspberry Pi](./Raspberry-Pi)
@@ -63,3 +64,5 @@ We look forward to your participation and the exciting advancements we can achie
 | **Headers & Connectors (JST, Dupont)** | Various      | 2.54mm standard headers and connectors                             | For connecting components to custom PCB. JST recommended for power-sensitive components.                                                             |
 | **Wire (Various Gauges)**           | Various      | Wires in different gauges (18, 16, 14 AWG)                         | Used for power and signal connections; wire gauge depends on current requirements (see guide).                                                       |
 | **Pi GPIO to Arduino Connection**   | -            | GPIO 14/15 (TX/RX) to Arduino RX/TX via Logic Level Converter      | Handles serial communication between Raspberry Pi and Arduino Pro Mini.                                                                              |
+
+Note: This is a constantly evolving project. If any of this information is outdated or incomplete please let me know in the community so I can update accordingly.
