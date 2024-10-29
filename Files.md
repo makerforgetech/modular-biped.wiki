@@ -2,18 +2,12 @@ This project utilises 3D printed parts to assemble the bipedal robot structure. 
 
 OnShape currently offers a free account which can be used to view and download the files. If you wish to edit the files, you will need to create an account and copy the files to your own workspace.
 
-# Version 4
+# Raspberry Pi 5 Support
 
 There is a video series on the progress integrating the new Raspberry Pi 5:
 [Pi 5 Build Logs](https://www.youtube.com/playlist?list=PL_ua9QbuRTv4hSXOWlezwGkKHAmydy9SN)
 
-Version 4 utilises the same files from Version 3 with the exception of the following:
-
-* [Head v4](https://cad.onshape.com/documents/2ff2b42ab754d3580a946425/w/3232eb421d270cc65bbd5055/e/6669b5a071858383fde77b3c) - This is the current version to accommodate the Raspberry Pi 5 and new custom PCB.
-
-* [Leg v4](https://cad.onshape.com/documents/d0bb4171e835cc48fa703b2a/w/eca89ef3de77390d65a160cd/e/d1c771da49dd5adf32169eb6) - Includes a better version of the leg joint with variables that can be used to adjust the size around different servos.
-
-# Version 3
+# Overview
 
 This project utilises 3D printed parts to assemble the bipedal robot structure. The files for these are available on OnShape, and can be downloaded from there. The links below will take you to the relevant OnShape documents.
 
@@ -42,8 +36,12 @@ There is a build guide available on the YouTube channel that covers assembly of 
 
 [Leg](https://youtu.be/5eHr3Pgxeqw)
 
-
 ## Leg
+
+### Final Update
+* [Leg v4](https://cad.onshape.com/documents/d0bb4171e835cc48fa703b2a/w/eca89ef3de77390d65a160cd/e/d1c771da49dd5adf32169eb6) - Includes an improved version of the leg joint with variables that can be used to adjust the size around different servos.
+
+### Original Parts
 * [Leg section](https://cad.onshape.com/documents/46babc57cdef50f20c7ebba6/w/c11c84cb309bf5409ce133af/e/647a417445ee8c7f2ce613f6?renderMode=0&uiState=64678074db4550293037a269) - Holds servos and connects joints. 4 needed per leg
 * [Spacer](https://cad.onshape.com/documents/ab748a2b165e4eea5c977daf/w/929bb3141ea8d9c0f7d0c582/e/c7e2339d28faee9684c316cf) - Attaches between `leg section` and `drive` or `inner drive`. 4 needed per leg
 * [Screw spacer](https://cad.onshape.com/documents/8adf24c49ce63d65933d7627/w/e37f0e6c40d6e09f576e6c94/e/2f2365a2d3372cc114461cef]) - Covers bolt covering space between `inner drive` and `leg section` or `foot section`. 2 needed per leg
@@ -66,10 +64,8 @@ There is a build guide available on the YouTube channel that covers assembly of 
 
 ## Neck & Head
 * [Neck](https://cad.onshape.com/documents/27949bbbbc5bafd6cf0f743b/w/44ee3f569cea75dd32ed1d65/e/9ccf5cf1105a5c7e92339433) - Attaches to body and houses two micro servos (recommended MG92b).
-* [Head](https://cad.onshape.com/documents/f4233124bf0c2cd12a0ce5e7/w/d35a21e8d93e060ed6f0ebe6/e/e8920e0b2d6baf6d7a5ec662) - Attaches to neck. Ignore outer shell component as this is WIP. Screws need to be added to mount on neck. This is an export from Fusion 360.
 
-# Version 2
-The files for the smaller robot are available on Tinkercad. Please note this version is no longer maintained.
-* [Tinkercad](https://www.tinkercad.com/things/63OXZasclFs)
-* [STLs](https://github.com/dmt-labs/modular-biped/tree/v2/3d_prints/v2)
-* Watch the build video here: [Companion Robot: Part 4 - 3D Model](https://www.youtube.com/watch?v=rwd3I7dGy_8)
+### Head (Pi 5)
+* [Head v4](https://cad.onshape.com/documents/2ff2b42ab754d3580a946425/w/3232eb421d270cc65bbd5055/e/6669b5a071858383fde77b3c) - This is the current version to accommodate the Raspberry Pi 5 and new custom PCB.
+### Head (Pi 3b+)
+* [Head](https://cad.onshape.com/documents/f4233124bf0c2cd12a0ce5e7/w/d35a21e8d93e060ed6f0ebe6/e/e8920e0b2d6baf6d7a5ec662) - Attaches to neck. Ignore outer shell component as this is WIP. Screws need to be added to mount on neck. This is an export from Fusion 360.

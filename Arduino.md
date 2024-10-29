@@ -6,7 +6,7 @@ The PCB is designed to connect the Raspberry Pi, Arduino, servos and MPU6050 to 
 
 The arduino sketch is designed to run independently of the Raspberry Pi, and is responsible for controlling the servos and reading the MPU6050 and battery voltage.
 
-The connection to the Raspberry Pi is optional, but allows servo positions to be set and the battery voltage to be read as required. In the absence of a connection, the arduino will continue to run the servos and animate the robot indpendently. This is useful if the Raspberry Pi is not available, or if the robot is being used in a 'headless' mode (no pun intented) for demonstration or to prolong battery life.
+The connection to the Raspberry Pi is optional, but allows servo positions to be set and the battery voltage to be read as required. In the absence of a connection, the arduino will continue to run the servos and animate the robot independently. This is useful if the Raspberry Pi is not available, or if the robot is being used in a 'headless' mode (no pun intended) for demonstration or to prolong battery life.
 
 ## Configuration
 
@@ -22,7 +22,6 @@ Can be installed via the arduino IDE:
 - Servo
 - ServoEasing
 - Adafruit_MPU6050
-
 
 ## Modules
 
@@ -43,16 +42,18 @@ Because of the safety checks in the servo manager, the IK module is not able to 
 
 ### Pi Connection
 
-In v2 the pi connection used a serial management library. This same library is in place in v3 but is currently not working correctly. This should be resolved shortly.
+In both Archie and Buddy, the pi connection used a serial management library.
 
 This module uses the `Order.h` constants to determine the type of data being sent between the arduino and pi and what type of value to expect.
 
 ### Battery monitor
+
 Due to a voltage divider on the custom PCB, the A0 pin of the arduino is fed the current supply voltage from the robot. If this is a battery the value will fluctuate between a min and max range mapped between 0 and 1024 in code.
 
 To utilise the battery monitor in the python software, this range can be updated in the `battery.py` module. See the [Modules](./Software:-Modules) section for more information.
 
 ### MPU6050 (accelerometer & gyroscope)
+
 The MPU6050 support enhances the capabilities of the project by incorporating the MPU6050 sensor. This feature provides the ability to integrate motion sensing and orientation detection into the sketch, enabling a wide range of possibilities for balance improvements.
 
 Getting Started:
@@ -67,7 +68,7 @@ The core functionality of the feature involves the continuous operation of the M
 
 
 # Animation
-The arduino sketch is configured to allow random animations to take place in the absense of any serial commands. This includes looking around randomly and adjusting the leg position slightly to compensate.
+The arduino sketch is configured to allow random animations to take place in the absence of any serial commands. This includes looking around randomly and adjusting the leg position slightly to compensate.
 
 # Connection via serial pins
 Connect the Pi GPIO 14 & 15 (tx & rx) to the arduino tx & rx (tx -> rx in both directions!) via a logic level shifter, as the Pi is 3v3 and the arduino is (most likely) 5v.

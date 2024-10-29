@@ -241,23 +241,33 @@ The sketch on the arduino can be updated directly from the Raspberry Pi using th
 
 A custom PCB has been designed to connect to the Raspberry Pi. This is available in the [circuits](https://github.com/makerforgetech/modular-biped/tree/main/circuits) folder.
 
-Version 4 of the PCB is the latest completed version that supports the Raspberry Pi. Take a look at the [discussion](
+The `Pi 5` PCB is the latest completed version that supports the Raspberry Pi. Take a look at the [discussion](
 https://github.com/makerforgetech/modular-biped/discussions/64#discussioncomment-7603158) for more information on this build.
 
-To print the PCB, upload the gerber files to a PCB printing service such as JLCPCB or PCBWay.
+There is also an earlier version built for the Pi 3b+ available. See below.
 
-## Version 4 Pinout
+To print the PCB, upload the gerber files to a PCB printing service such as PCBWay.
+
+## Pi 5 PCB
 
 Take a look at the schematic for this information.
 
-![PCB layout](https://private-user-images.githubusercontent.com/6583012/283929534-f2cd802d-78b4-4da0-b722-29b35c9fd696.png?jwt=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3MTY0MDc0NDUsIm5iZiI6MTcxNjQwNzE0NSwicGF0aCI6Ii82NTgzMDEyLzI4MzkyOTUzNC1mMmNkODAyZC03OGI0LTRkYTAtYjcyMi0yOWIzNWM5ZmQ2OTYucG5nP1gtQW16LUFsZ29yaXRobT1BV1M0LUhNQUMtU0hBMjU2JlgtQW16LUNyZWRlbnRpYWw9QUtJQVZDT0RZTFNBNTNQUUs0WkElMkYyMDI0MDUyMiUyRnVzLWVhc3QtMSUyRnMzJTJGYXdzNF9yZXF1ZXN0JlgtQW16LURhdGU9MjAyNDA1MjJUMTk0NTQ1WiZYLUFtei1FeHBpcmVzPTMwMCZYLUFtei1TaWduYXR1cmU9YWUyY2UyNjg0Mzg3MGZlNTAxY2E1NjQ4NWQzYjY1ZWEwYmI1MjdkODdkOWY1ODYyYjc3MTQ4ZTA4ZjI2NTY5ZSZYLUFtei1TaWduZWRIZWFkZXJzPWhvc3QmYWN0b3JfaWQ9MCZrZXlfaWQ9MCZyZXBvX2lkPTAifQ.LHumX0TBKATKax8z4CoyCops4Z0oIxS9yB9myt7_AF0)
+![PCB layout](https://github.com/makerforgetech/modular-biped/blob/develop/circuits/v4/Head/v4head/v4head-brd.svg)
+
+[PCB Files](https://github.com/makerforgetech/modular-biped/tree/develop/circuits/v4/Head/v4head)
+
+There are details of the PCB build process in the [playlist](https://www.youtube.com/watch?v=Nqp4vuDWgpw&list=PL_ua9QbuRTv4hSXOWlezwGkKHAmydy9SN)
+
+## Pi 3b+ PCB
 
 Version 3 is a simpler version that supports the Raspberry Pi.
 ![PCB layout](https://github.com/dmt-labs/modular-biped/blob/v3/circuits/v3/head/head_pcb.png)
 
-## Version 3 Pinout
+[PCB Files](https://github.com/makerforgetech/modular-biped/tree/develop/circuits/v3/head)
 
 The following shows the pins in use on the Raspberry Pi using the custom PCB. See the [wiki](./Software:-Modules) for more information on the features.
+
+The PCBs connect to the Arduino PCB (see the [Arduino](./Arduino) page for details on the Arduino PCB pinout).
 
 ```
 LLC+MEMS+I2C - 3V3  (1) (2)  5V - Power
