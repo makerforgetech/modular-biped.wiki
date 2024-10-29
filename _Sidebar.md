@@ -19,4 +19,4 @@ Releases:
         - [Adding a module](Software:-Creating-a-module)
         - [Movement and animations](Software:-Movement-and-animations)
 - Archie (legacy)
-    - [Archie](Archie:Home)
+    - [Archie](Archie-Home)
