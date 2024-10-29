@@ -30,8 +30,7 @@ The files for the smaller robot are available on Tinkercad. Please note this ver
 
 # Code
 
-The code is available in GitHub: [View and Download](https://github.com/makerforgetech/modular-biped/tree/v2)
-
+The code is available in GitHub: [View and Download](https://github.com/makerforgetech/modular-biped/tree/archie)
 
 # PCBs
 

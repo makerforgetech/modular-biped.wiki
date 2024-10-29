@@ -24,7 +24,7 @@ There are currently several versions of this project,
 
 ## Code
 
-The code is available in GitHub: [View and Download](https://github.com/makerforgetech/modular-biped/tree/master)
+The code is available in GitHub: [View and Download](https://github.com/makerforgetech/modular-biped/tree/main)
 
 See the Software section of the wiki for more information on the code and how to use it.
 
