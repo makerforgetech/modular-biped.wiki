@@ -14,9 +14,7 @@ Releases:
     - [Electronics](Electronics)
     - [Raspberry Pi](Raspberry-Pi)
     - [Arduino](Arduino)
-    - Software
-        - [Modules](Software-Modules)
-        - [Adding a module](Software-Creating-a-module)
+    - [Software](Software)
         - [Movement and animations](Software-Movement-and-animations)
 - Archie (legacy)
     - [Archie](Archie-Home)

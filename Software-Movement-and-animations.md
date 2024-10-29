@@ -1,6 +1,6 @@
 # Introduction
 
-The movement of the leg and neck servos is managed directly by the Arduino. The range of each servo is defined in code and can be callibrated manually. See the [MakerForge.tech post](https://www.makerforge.tech/posts/biped-servo-calibration/) and video for more information.
+The movement of the leg and neck servos is managed directly by the Arduino. The range of each servo is defined in code and can be calibrated manually. See the [MakerForge.tech post](https://www.makerforge.tech/posts/biped-servo-calibration/) and video for more information.
 
 The Arduino sketch includes basic inverse kinematics to calculate the leg height and also integrates with an MPU6050 inertial measurement unit (IMU) to balance the relative angle of the body. These aspects are also controlled directly by the Arduino when needed.
 
@@ -8,15 +8,15 @@ The Arduino can assume complete control of the robot's movement to trigger rando
 
 # Raspberry Pi Controlled Movement
 
-The Raspberry Pi can assume temporary control of the servos by issuing instructions over serial.
+The Raspberry Pi can assume control of the servos by issuing instructions over serial.
 
-In order to send instructions to the Arduino for movement, the Raspberry Pi utilises the `robust_serial` library wrapped in a custom module located within `modules/arduinoserial.py`.
+In order to send instructions to the Arduino for movement, the Raspberry Pi utilises the `robust_serial` library wrapped in a custom module `ArduinoSerial` located within `modules/network/arduinoserial.py`.
 
-[Ref: Arduino Serial Module](https://github.com/makerforgetech/modular-biped/blob/develop/modules/arduinoserial.py)
+[Ref: Arduino Serial Module](https://github.com/makerforgetech/modular-biped/blob/main/modules/network/arduinoserial.py)
 
 However, the default approach to managing servos is using the `Servo` module which subscribes to the pubsub topics `servo:[identifier]:mvabs` and `servo:[identifier]:mv` for absolute and relative servo positioning respectively.
 
-[Ref: Servo Module](https://github.com/makerforgetech/modular-biped/blob/develop/modules/actuators/servo.py)
+[Ref: Servo Module](https://github.com/makerforgetech/modular-biped/blob/main/modules/actuators/servo.py)
 
 `pub.sendMessage('servo:[identifier]:mvabs', percentage)`: Move servo `[identifer]` to an absolute position (0 - 100)
 `pub.sendMessage('servo:[identifier]:mv', percentage)`: Move servo `[identifer]` to a position relative to the current position (0 - 100)
@@ -26,18 +26,52 @@ Identifiers are defined as the index in the `config/servos.yml`:
 
 ```
 servos:
-  conf:
-    leg_l_hip: { id: 0, pin: 9, range: [20, 160], start: 19 }
-    leg_l_knee: { id: 1, pin: 10, range: [5, 175], start: 12 }
-    leg_l_ankle: { id: 2, pin: 11, range: [40, 180], start: 52 }
-    leg_r_hip: { id: 3, pin: 6, range: [20, 160], start: 93 }
-    leg_r_knee: { id: 4, pin: 7, range: [5, 175], start: 190 }
-    leg_r_ankle: { id: 5, pin: 8, range: [40, 180], start: 88 }
-    tilt: { id: 6, pin: 2, range: [60, 120], start: 50 }
-    pan: { id: 7, pin: 3, range: [30, 150], start: 50 }
+  enabled: true
+  path: "modules.actuators.servo.Servo" # Include class name here
+  instances:
+    - name: "leg_l_hip"
+      id: 0
+      pin: 9
+      range: [0, 180]
+      start: 40
+    - name: "leg_l_knee"
+      id: 1
+      pin: 10
+      range: [0, 180]
+      start: 10
+    - name: "leg_l_ankle"
+      id: 2
+      pin: 11
+      range: [5, 165]
+      start: 100
+    - name: "leg_r_hip"
+      id: 3
+      pin: 6
+      range: [0, 180]
+      start: 60
+    - name: "leg_r_knee"
+      id: 4
+      pin: 7
+      range: [0, 180]
+      start: 90
+    - name: "leg_r_ankle"
+      id: 5
+      pin: 8
+      range: [10, 180]
+      start: 0
+    - name: "tilt"
+      id: 6
+      pin: 2
+      range: [60, 120]
+      start: 50
+    - name: "pan"
+      id: 7
+      pin: 3
+      range: [30, 150]
+      start: 50
 ```
 
-[Ref: Servo Config](https://github.com/makerforgetech/modular-biped/blob/develop/config/servos.yml)
+[Ref: Servo Config](https://github.com/makerforgetech/modular-biped/blob/main/config/servos.yml)
 
 For example, the above can be used to manage precise servo movement, such as object tracking:
 
@@ -56,32 +90,14 @@ As servo positioning can be complex, a preset list of animations are available v
 
 Each animation is stored in the `animations` directly, simply pass the name of the `.json` to the `animate` topic's `action` parameter.
 
-[Directory of Animations](https://github.com/makerforgetech/modular-biped/tree/develop/animations)
+[Directory of Animations](https://github.com/makerforgetech/modular-biped/tree/main/animations)
 
-[Ref: Animation Module](https://github.com/makerforgetech/modular-biped/blob/develop/modules/animate.py)
+[Ref: Animation Module](https://github.com/makerforgetech/modular-biped/blob/main/modules/animate.py)
 
 # Examples
 
 ```
-from pubsub import pub
-from time import sleep
-from modules.config import Config
-from modules.arduinoserial import ArduinoSerial
-from modules.actuators.servo import Servo
-from modules.animate import Animate
-
-animate = Animate()
-
-# Arduino connection
-serial = ArduinoSerial()
-
-servos = dict()
-servo_conf = Config.get('servos','conf')
-for key in servo_conf:
-    s = servo_conf[key]
-    servos[key] = Servo(s['pin'], key, s['range'], s['id'], start_pos=s['start'])
-
-# Head
+# Start
 print('Moving')
 # Full Right
 pub.sendMessage('servo:pan:mvabs', percentage=0)
@@ -150,3 +166,9 @@ The following types are possible:
 When a servo type is passed (either absolute or relative), the identifier should include the identifier of the servo or list of identifiers to move.
 
 The message should then be a value between 0 and 100 representing the percentage value (or change, if relative) of the servo.
+
+# Pi Servo Control
+
+The head also has a single servo connected that is controlled directly by the Raspberry Pi. This is managed by the `PiServo` module located in `modules/actuators/piservo.py`.
+
+This module currently controls a single servo but could be adapted to control multiple servos if required (assuming pin availability).
