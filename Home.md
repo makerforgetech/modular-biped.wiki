@@ -16,13 +16,13 @@ The Modular Biped Robot Project is designed to provide a flexible and modular fr
 
 There are currently several versions of this project, 
 
-- The current release is Buddy, which is a larger and more stable build.
+- Archie is the original version, smaller and less stable. The [detail of this version](Archie:Home) is still available only for reference. 
+
+- The current release is Buddy, which is a larger and more stable build. **This is the build you should choose**
 
 - Future development is ongoing on Cody, which utilises more advanced components and is designed to be more robust and capable than Buddy.
 
-- Archie is the original version, smaller and less stable. The [detail of this version](Archie:Home) is still available only for reference. 
-
-**Note: You may see references to version numbers in the software or circuits folder. Please remember that these version numbers do not correspond to the project version, but rather the version of the software or PCB design. Follow the guides in the wiki for the most up-to-date information.**
+**Note: You may see references to version numbers in the software or circuits folder. Please remember that these version numbers do not correspond to the project version, but rather the version of the software or PCB design. Follow the guides in this wiki for the most up-to-date information.**
 
 ## Code
 
@@ -43,9 +43,9 @@ We look forward to your participation and the exciting advancements we can achie
 
 ## Bill of Materials (BOM)
 
-| **Item**                           | **Quantity** | **Description**                                                   | **Notes**                                                                                                                                           |
+| **Item**                            | **Quantity** | **Description**                                                   | **Notes**                                                                                                                                           |
 |-------------------------------------|--------------|-------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
-| **3D Prints**         | MANY            | Files are available via OnShape for printing                           | 
+| **3D Prints**                       | MANY            | Files are available via OnShape for printing                           | 
 | **Power Source and Switch**         | 1            | USB-C PD power source & selector switch                           | Allows selection between USB-C PD and 18650 batteries.                                                                                               |
 | **18650 Batteries**                 | 3            | 18650 rechargeable lithium batteries                              | Connected in parallel with USB-C PD power source.                                                                                                    |
 | **Buck Converters (DC-DC)**         | 2            | Buck converter modules                                            | Steps down voltage to 5V, one for Raspberry Pi, another for Arduino and servos.                                                                      |
@@ -60,8 +60,15 @@ We look forward to your participation and the exciting advancements we can achie
 | **Neopixel LED Ring**               | 1            | RGB LED ring                                                      | For the robot’s eye; controlled via Raspberry Pi or Arduino.                                                                                         |
 | **Custom PCB**                      | 2            | Custom PCBs for Raspberry Pi and Arduino Pro Mini               | Connects Raspberry Pi, Arduino, servos, MPU6050, and power management board. Gerber files available.                                                 |
 | **Logic Level Converter**           | 1            | Bidirectional level shifter (3.3V to 5V)                           | For connecting Raspberry Pi (3.3V logic) to Arduino Pro Mini (5V logic).                                                                            |
-| **Headers & Connectors (JST, Dupont)** | Various      | 2.54mm standard headers and connectors                             | For connecting components to custom PCB. JST recommended for power-sensitive components.                                                             |
+| **Headers & Connectors (JST, Dupont)** | Various   | 2.54mm standard headers and connectors                             | For connecting components to custom PCB. JST recommended for power-sensitive components.                                                             |
 | **Wire (Various Gauges)**           | Various      | Wires in different gauges (18, 16, 14 AWG)                         | Used for power and signal connections; wire gauge depends on current requirements (see guide).                                                       |
 | **Pi GPIO to Arduino Connection**   | -            | GPIO 14/15 (TX/RX) to Arduino RX/TX via Logic Level Converter      | Handles serial communication between Raspberry Pi and Arduino Pro Mini.                                                                              |
+| **Microwave Sensor**                | 1            | RCWL-0516 microwave sensor                                        | For detecting movement.                                                                                                                              |
+| **M8 Bolts & Nuts**                 | 6      | 6X 7.5m bolts and nuts for assembly. Min length: 45mm                                    | Used for connecting 3D-printed parts and servos.                                                                                                      |
+| **608ZZ Skateboard Bearings**       | 13           | ABEC-7 bearings for leg and neck pan  [8 * 22 * 7mm]                             | For smooth movement of the legs and neck.                                                                                                            |
+| **693ZZ Mini Ball Bearings**        | 6            | Small double shielded bearings for hip and neck tilt [3 * 8 * 4mm] | For smooth movement of the hip and neck tilt.                                                                                                        |
+| **16mm Cabochon**                   | 1            | Transparent cover for LED eye                                     | For the robot’s eye; can be purchased online.                                                                                                        |
+| **Nylon Screws & Spacers**          | Various      | M3 Hex Nylon Standoff Spacer Column PCB Fixed Plastic Screws      | For assembling 3D-printed parts and components.                                                                                                      |
 
-Note: This is a constantly evolving project. If any of this information is outdated or incomplete please let me know in the community so I can update accordingly.
+
+Note: If any of this information is outdated or incomplete please let me know in the community so I can update accordingly.
