@@ -24,7 +24,7 @@ For more information on the build please see the YouTube playlist below
 # 3d Print Files
 
 The files for the smaller robot are available on Tinkercad. Please note this version is no longer maintained.
-* [Tinkercad](https://www.tinkercad.com/things/63OXZasclFs)
+* [Tinkercad](https://www.tinkercad.com/things/63OXZasclFs-companion-robot-archie-complete)
 * [STLs](https://github.com/dmt-labs/modular-biped/tree/archie/3d_prints/v2)
 * Watch the build video here: [Companion Robot: Part 4 - 3D Model](https://www.youtube.com/watch?v=rwd3I7dGy_8)
 
