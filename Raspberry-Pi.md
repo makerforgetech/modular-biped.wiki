@@ -261,7 +261,7 @@ There are details of the PCB build process in the [playlist](https://www.youtube
 ## Pi 3b+ PCB
 
 Version 3 is a simpler version that supports the Raspberry Pi.
-![PCB layout](https://github.com/dmt-labs/modular-biped/blob/v3/circuits/v3/head/head_pcb.png)
+![PCB layout](https://github.com/dmt-labs/modular-biped/blob/buddy-pi3/circuits/v3/head/head_pcb.png)
 
 [PCB Files](https://github.com/makerforgetech/modular-biped/tree/develop/circuits/v3/head)
 

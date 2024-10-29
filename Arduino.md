@@ -81,9 +81,9 @@ To upload over serial pins, press the reset button on the Arduino at the point t
 
 # PCB Layout
 
-A custom PCB has been designed to connect to the Arduino. This is available in the [circuits](https://github.com/dmt-labs/modular-biped/tree/v3/circuits) folder.
+A custom PCB has been designed to connect to the Arduino. This is available in the [circuits](https://github.com/dmt-labs/modular-biped/tree/buddy-pi3/circuits) folder.
 
-![PCB layout](https://github.com/dmt-labs/modular-biped/blob/v3/circuits/v3/body/body_pcb.png)
+![PCB layout](https://github.com/dmt-labs/modular-biped/blob/buddy-pi3/circuits/v3/body/body_pcb.png)
 
 ## Pinout
 

@@ -8,7 +8,7 @@ This wiki serves as a comprehensive resource for the development and utilization
 
 ## Overview
 
-![Full project (front view)](https://github.com/dmt-labs/modular-biped/blob/v2/images/full_project_front_thumb.jpg)
+![Full project (front view)](https://github.com/dmt-labs/modular-biped/blob/archie/images/full_project_front_thumb.jpg)
 
 The Modular Biped Robot Project is designed to provide a flexible and modular framework for robotics development using Python and C++ on the Raspberry Pi and Arduino platforms. It aims to enable developers, robotics enthusiasts, and curious individuals to experiment, create, and customize their own biped robots. With a range of features and functionalities and the option to add your own easily, the Modular Biped Robot Project offers an exciting opportunity to explore the world of robotics.
 
@@ -25,7 +25,7 @@ For more information on the build please see the YouTube playlist below
 
 The files for the smaller robot are available on Tinkercad. Please note this version is no longer maintained.
 * [Tinkercad](https://www.tinkercad.com/things/63OXZasclFs)
-* [STLs](https://github.com/dmt-labs/modular-biped/tree/v2/3d_prints/v2)
+* [STLs](https://github.com/dmt-labs/modular-biped/tree/archie/3d_prints/v2)
 * Watch the build video here: [Companion Robot: Part 4 - 3D Model](https://www.youtube.com/watch?v=rwd3I7dGy_8)
 
 # Code
@@ -42,17 +42,17 @@ Both files were created in Fritzing, and the Gerber files are available in the r
 
 The upper PCB connects to the Raspberry Pi and faciliates communication to the Arduino. 
 
-https://github.com/makerforgetech/modular-biped/tree/v2/circuits/v2/Upper
+https://github.com/makerforgetech/modular-biped/tree/archie/circuits/v2/Upper
 
-![Upper PCB - Archie](https://github.com/makerforgetech/modular-biped/blob/v2/circuits/v2/Upper/Top%20Feb%202021_pcb.png)
+![Upper PCB - Archie](https://github.com/makerforgetech/modular-biped/blob/archie/circuits/v2/Upper/Top%20Feb%202021_pcb.png)
 
 ## Lower PCB
 
 The lower PCB connects to the Arduino and provides power and control to the servos.
 
-https://github.com/makerforgetech/modular-biped/tree/v2/circuits/v2/Lower
+https://github.com/makerforgetech/modular-biped/tree/archie/circuits/v2/Lower
 
-![Lower PCB - Archie](https://github.com/makerforgetech/modular-biped/blob/v2/circuits/v2/Lower/Screenshot%202021-02-15%20at%2019.20.31.png)
+![Lower PCB - Archie](https://github.com/makerforgetech/modular-biped/blob/archie/circuits/v2/Lower/Screenshot%202021-02-15%20at%2019.20.31.png)
 
 
 ## Contributions and Discussions
