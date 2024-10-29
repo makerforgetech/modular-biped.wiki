@@ -5,7 +5,7 @@
 
 Releases:
 - Cody (preview)
-    - [Cody](Cody:Home)
+    - [Cody](Cody-Home)
 - Buddy (current)
     - [Buddy](Home)
         - [Overview](Home#overview)
@@ -15,8 +15,8 @@ Releases:
     - [Raspberry Pi](Raspberry-Pi)
     - [Arduino](Arduino)
     - Software
-        - [Modules](Software:-Modules)
-        - [Adding a module](Software:-Creating-a-module)
-        - [Movement and animations](Software:-Movement-and-animations)
+        - [Modules](Software-Modules)
+        - [Adding a module](Software-Creating-a-module)
+        - [Movement and animations](Software-Movement-and-animations)
 - Archie (legacy)
     - [Archie](Archie-Home)

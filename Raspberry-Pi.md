@@ -265,7 +265,7 @@ Version 3 is a simpler version that supports the Raspberry Pi.
 
 [PCB Files](https://github.com/makerforgetech/modular-biped/tree/develop/circuits/v3/head)
 
-The following shows the pins in use on the Raspberry Pi using the custom PCB. See the [wiki](./Software:-Modules) for more information on the features.
+The following shows the pins in use on the Raspberry Pi using the custom PCB. See the [wiki](./Software-Modules) for more information on the features.
 
 The PCBs connect to the Arduino PCB (see the [Arduino](./Arduino) page for details on the Arduino PCB pinout).
 
