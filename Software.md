@@ -178,7 +178,9 @@ This varying frequency allows different behaviours to be scheduled with the appr
 # Learn More
 
 You can read more about the modular configuration architecture on the MakerForge.tech website:
+
 [Dynamic Module Loading in Python](https://www.makerforge.tech/posts/dynamic-module-loading-python/)
+
 [Dynamic Dependency Management](https://www.makerforge.tech/posts/dynamic-dependency-management/)
 
 # Existing Modules: Key Information
