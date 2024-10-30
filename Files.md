@@ -28,6 +28,77 @@ The LED eye is covered  with a single 16mm cabochon, which can be purchased from
 
 Required electronics will be listed in the [Electronics](./Electronics) page.
 
+## Assembly Guide
+
+The assembly of the full robot has been created in OnShape to assist in the build process. This can be viewed [here](
+https://cad.onshape.com/documents/5c336876b11e22a4443f6784/w/87dbcbcd662012116f39d4c8/e/4835b0c4a5edc49489370a7c?renderMode=0&uiState=6722704ec0dd8d4c24e660bb).
+
+![Assembly - Buddy Full](https://github.com/makerforgetech/modular-biped/blob/develop/images/assembly_full.png)
+
+## 3d Printed Parts (Bill of Materials)
+
+| Item     | Quantity | Name                 |
+|----------|----------|----------------------|
+| 1        | 1        | Neck Assembly        |
+| 1.1      | 1        | Body Assembly        |
+| 1.1.1    | 1        | Battery Front Panel  |
+| 1.1.2    | 1        | Battery Left Panel   |
+| 1.1.3    | 1        | Battery Panel        |
+| 1.1.4    | 1        | Battery Right Panel  |
+| 1.1.5    | 1        | Cradle               |
+| 1.1.6    | 2        | Large Shelf          |
+| 1.1.7    | 1        | Large Shelf (clone)  |
+| 1.1.8    | 1        | Left Side Panel      |
+| 1.1.9    | 1        | Mount                |
+| 1.1.10   | 1        | Mount (mirror)       |
+| 1.1.11   | 1        | Power Back           |
+| 1.1.12   | 1        | Power Front          |
+| 1.1.13   | 1        | Right Side Panel     |
+| 1.1.14   | 1        | Switch Face          |
+| 1.1.15   | 1        | Voltmeter            |
+| 1.2      | 1        | PanServoMount        |
+| 1.3      | 1        | ServoArm             |
+| 1.4      | 1        | ServoArmExt          |
+| 1.5      | 1        | ServoHorn            |
+| 1.6      | 1        | Support              |
+| 1.7      | 1        | Support (mirror)     |
+| 2        | 1        | Head Assembly        |
+| 2.1      | 1        | Camera Cap           |
+| 2.2      | 1        | DCDC Mount           |
+| 2.3      | 1        | Ear Inner            |
+| 2.4      | 1        | Ear Outer            |
+| 2.5      | 1        | Face                 |
+| 2.6      | 1        | Lens                 |
+| 2.7      | 1        | Lower                |
+| 2.8      | 1        | Middle               |
+| 2.9      | 1        | Servo Mount          |
+| 2.10     | 1        | Upper (reduced)      |
+| 3        | 1        | Leg Assembly         |
+| 3.1      | 2        | Gear Support         |
+| 3.2      | 2        | Gear Support Shim    |
+| 3.3      | 2        | Outer Spacer         |
+| 3.4      | 4        | Servo Mount          |
+| 3.5      | 2        | Servo Mount Spacer   |
+| 3.6      | 2        | Leg v3 v24           |
+| 3.7      | 1        | Bearing Spacer       |
+| 3.8      | 1        | Lower Drive          |
+| 3.9      | 1        | Screw Spacer         |
+| 3.10     | 3        | Herring1.55.18t.mnt  |
+| 3.11     | 1        | Drive (full - 1.55)  |
+| 4        | 1        | Right Leg Assembly   |
+| 4.1      | 2        | Gear Support         |
+| 4.2      | 2        | Gear Support Shim    |
+| 4.3      | 2        | Outer Spacer         |
+| 4.4      | 4        | Servo Mount          |
+| 4.5      | 2        | Servo Mount Spacer   |
+| 4.6      | 2        | Leg v3 v24           |
+| 4.7      | 1        | Bearing Spacer       |
+| 4.8      | 1        | Lower Drive          |
+| 4.9      | 1        | Screw Spacer         |
+| 4.10     | 3        | Herring1.55.18t.mnt  |
+| 4.11     | 1        | Drive (full - 1.55)  |
+
+
 ## Build guide
 
 There is a build guide available on the YouTube channel that covers assembly of the head and leg components.
@@ -37,6 +108,8 @@ There is a build guide available on the YouTube channel that covers assembly of 
 [Leg](https://youtu.be/5eHr3Pgxeqw)
 
 ## Leg
+
+![Assembly - Buddy Leg](https://github.com/makerforgetech/modular-biped/blob/develop/images/assembly_leg.png)
 
 ### Latest Update
 _A complete rebuild of the leg section to improve the design_
@@ -62,9 +135,16 @@ _These are the original parts for the leg section, but have been replaced by the
 * [Drive (half)](https://cad.onshape.com/documents/ee6e6ec783ad8e1aa3bc701b/w/cdbdc9ad5f0b4e83141fa995/e/c303017df28be465e49cad6a) -  Attaches to `hip joint upper`. 1 needed per hip
 
 ## Body
+
+![Assembly - Buddy Body](https://github.com/makerforgetech/modular-biped/blob/develop/images/assembly_body.png)
+
 * [Body](https://cad.onshape.com/documents/2847233f33aab45fe405538e/w/bee9409e13e5a847e8629e19/e/4955af09cbb743f37936c9fa) - Current design for body and hip joint. Attach `hip` components above.
 
 ## Neck & Head
+
+![Assembly - Buddy Head](https://github.com/makerforgetech/modular-biped/blob/develop/images/assembly_head.png)
+![Assembly - Buddy Neck](https://github.com/makerforgetech/modular-biped/blob/develop/images/assembly_neck.png)
+
 * [Neck](https://cad.onshape.com/documents/27949bbbbc5bafd6cf0f743b/w/44ee3f569cea75dd32ed1d65/e/9ccf5cf1105a5c7e92339433) - Attaches to body and houses two micro servos (recommended MG92b).
 
 ### Head (Pi 5)

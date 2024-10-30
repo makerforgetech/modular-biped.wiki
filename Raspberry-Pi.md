@@ -250,11 +250,11 @@ To print the PCB, upload the gerber files to a PCB printing service such as PCBW
 
 ## Pi 5 PCB
 
-Take a look at the schematic for this information.
+See the full schematic for more information (click to enlarge):
 
-![PCB layout](https://github.com/makerforgetech/modular-biped/blob/develop/circuits/v4/Head/v4head/v4head-brd.svg)
+[![PCB layout](https://github.com/dmt-labs/modular-biped/blob/develop/circuits/v4/head/head_schematic.png)](/home/dan/projects/modular-biped/blob/develop/circuits/v4/Head/head_schematic.pdf)
 
-[PCB Files](https://github.com/makerforgetech/modular-biped/tree/develop/circuits/v4/Head/v4head)
+[PCB Files](https://github.com/makerforgetech/modular-biped/tree/develop/circuits/v4/Head/v4head).
 
 There are details of the PCB build process in the [playlist](https://www.youtube.com/watch?v=Nqp4vuDWgpw&list=PL_ua9QbuRTv4hSXOWlezwGkKHAmydy9SN)
 
