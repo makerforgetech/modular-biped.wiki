@@ -252,7 +252,7 @@ To print the PCB, upload the gerber files to a PCB printing service such as PCBW
 
 See the full schematic for more information (click to enlarge):
 
-[![PCB layout](https://github.com/dmt-labs/modular-biped/blob/develop/circuits/v4/head/head_schematic.png)](/home/dan/projects/modular-biped/blob/develop/circuits/v4/Head/head_schematic.pdf)
+[![PCB layout](https://github.com/makerforgetech/modular-biped/blob/develop/circuits/v4/Head/head_schematic.png)](https://github.com/makerforgetech/modular-biped/blob/develop/circuits/v4/Head/head_schematic.pdf)
 
 [PCB Files](https://github.com/makerforgetech/modular-biped/tree/develop/circuits/v4/Head/v4head).
 
