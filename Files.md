@@ -134,6 +134,12 @@ _These are the original parts for the leg section, but have been replaced by the
 * [Screw spacer](https://cad.onshape.com/documents/8adf24c49ce63d65933d7627/w/e37f0e6c40d6e09f576e6c94/e/2f2365a2d3372cc114461cef]) - Covers bolt covering space between `inner drive` and `leg section`. 1 needed per hip
 * [Drive (half)](https://cad.onshape.com/documents/ee6e6ec783ad8e1aa3bc701b/w/cdbdc9ad5f0b4e83141fa995/e/c303017df28be465e49cad6a) -  Attaches to `hip joint upper`. 1 needed per hip
 
+**Note**: If you find that the servo gear collides with the hip because it is too close (depending on your servo), you can use one of the 'Bearing Spacer' parts to move the leg away from the hip slightly to allow room for better alignment. 
+
+Just add the 'Bearing spacer' in between the 'Drive (half)' and the 'Leg section' on the hip joint.
+
+This isn't included in the default configuration assembly, but is a good solution to this problem suggested by the community. 
+
 ## Body
 
 ![Assembly - Buddy Body](https://github.com/makerforgetech/modular-biped/blob/develop/images/assembly_body.png)
