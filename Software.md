@@ -12,11 +12,14 @@ The following modules are currently available:
 - **Logging**: Logs data to a file for debugging and analysis.
 - **Motion**: Handles motion detection using an onboard microwave motion sensor.
 - **Neopixel**: Controls the onboard Neopixel LEDs for visual feedback.
+- **Personality**: Defines the robot's personality and responses to published topics.
 - **PiServo**: Controls the servos connected to the Raspberry Pi.
 - **PiTemperature**: Reads the temperature from the integrated temperature sensor on the Raspberry Pi.
-- **RTLSDR**: Uses an RTL-SDR dongle to receive and process radio signals.
+- **RTLSDR**: Uses an RTL-SDR (software defined radio) dongle to receive and process radio signals from digital devices.
 - **Serial**: Handles serial communication between the Raspberry Pi and Arduino.
 - **Servos**: Controls the servos connected to the Arduino via the Raspberry Pi and the serial connection.
+- **SpeechInput**: Handles speech input using the onboard microphone.
+- **Telegram**: Integrates with the Telegram API to send and receive messages.
 - **Tracking**: Uses computer vision to track objects and faces using the onboard camera.
 - **Translator**: Translates text between languages using the Google Translate API.
 - **TTS**: Converts text to speech using the onboard speaker.
@@ -164,6 +167,24 @@ module_name:
 ```
 
 The `config.py` script will import all yaml files in this directory and merge them into a single config, accessible via `Config.get([module], [parameter])`. Ensure that your name does not conflict with other existing modules.
+
+### Adding secrets
+
+Secrets such as tokens or other sensitive information should not be stored within a module config file. Instead, they should be exported as environment variables and accessed via the `os` module.
+
+```shell
+$ vim ~/.bashrc
+export SECRET="my_secret"
+$ source ~/.bashrc
+```
+
+```python
+import os
+my_secret = os.getenv('SECRET')
+```
+
+This is currently in use in a number of modules to store API keys and other sensitive information.
+
 
 ## Triggering periodic behaviour within a module (loop event)
 There are several events that are fired periodically during the execution of the code.
