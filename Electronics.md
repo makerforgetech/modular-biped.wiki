@@ -9,7 +9,7 @@ Broadly speaking, the project requires the following components. I have included
   - 9 [SG5010](https://www.amazon.co.uk/goods4less-BPSCP-155-MC02062-IT/dp/B01EK8OL3E/ref=sr_1_6?crid=10OL03426FAY7&keywords=SG5010&qid=1692031721&sprefix=sg5%2Caps%2C139&sr=8-6) servos for the legs
   - 2 TowerPro MG92B servos for the neck and head + an additional servo for the ear.
   - An [MPU6050](https://www.amazon.co.uk/AZDelivery-MPU-6050-Gyroscope-Accelerometer-including/dp/B07TKLYBD6/ref=sr_1_1_sspa?crid=2BA5V6I1O7SIH&keywords=GY-521&qid=1692031793&sprefix=gy-521%2Caps%2C103&sr=8-1-spons&sp_csd=d2lkZ2V0TmFtZT1zcF9hdGY&psc=1) accelerometer / gyroscope (optional- used to balance the robot)
-  - 2 resistors for the voltage divider. (optional - only used for the battery monitor)
+  - 2 resistors for the voltage divider. (optional - only used for the battery monitor, see below)
   - A Raspberry Pi with custom PCB to control the related components.
   - A camera module. Mine uses a wide angle lens (used for vision input)
   - A buzzer (used for audio output)
@@ -28,6 +28,14 @@ See the [Raspberry Pi](./Raspberry-Pi) page for details on the Raspberry Pi PCB 
 The PCBs can be ordered and printed by uploading the gerber files to an appropriate PCB printing service.
 
 See this discussion for more information on the head PCB: https://github.com/makerforgetech/modular-biped/discussions/64
+
+## Battery Monitor
+
+The battery monitor is a simple voltage divider that allows the Arduino to monitor the battery voltage. This is useful to prevent the batteries from being over-discharged. The voltage divider is connected to the Arduino's analog input and the battery voltage is calculated.
+
+WARNING: The values chosen of the resistors should ensure the output to the Arduino is no more than 5v to A0 when batteries are fully charged (or USB-C voltage set).
+
+Note: this is optional as the software for this is not currently in use.
 
 ## Headers and connections
 
