@@ -78,6 +78,7 @@ The item name or description can be used to source these parts. I have deliberat
 | **3W 4 Ohm Speaker**                | 1            | Small speaker for audio output. 3W 4 Ohm                                     | For audio output.                                                                                                                                   |
 | **SK6812 Neopixel**                 | 5            | SK6812 Mini 3535 5050 SMD Addressable Digital RGB LED 4 pin Chip 5V          | SMD to attach to custom Pi PCB.                                                                                                                     |
 | **Neopixel Driver**                 | 1            | Adafruit NeoDriver - I2C to NeoPixel Driver Board - Stemma QT                | For controlling the Neopixels via I2C.                                                                                                              |
+| **SDR USB Reciever & Antenna**      | 1 (optional) | Nooelec NESDR Nano 3 USB OTG Bundle                                          | Contains the antenna for the ear and the USB module. [Read More](https://www.makerforge.tech/posts/nooelec-sdr-module/)                             | 
 
 Note: If any of this information is outdated or incomplete please let me know in the community so I can update accordingly.
 
