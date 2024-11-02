@@ -80,3 +80,19 @@ The item name or description can be used to source these parts. I have deliberat
 | **Neopixel Driver**                | 1            | Adafruit NeoDriver - I2C to NeoPixel Driver Board - Stemma QT                                               | For controlling the Neopixels via I2C.                                                                                         |
 
 Note: If any of this information is outdated or incomplete please let me know in the community so I can update accordingly.
+
+## Licencing
+
+The Modular Biped Robot Project is an open-source project released under the GNU General Public License (GPL) Version 3 (GPLv3) license. This means that you are free to use, modify, and distribute the project and its components as long as you adhere to the terms of the license. 
+
+1. GPLv3 explicitly allows for the software to be used for any purpose, including commercial use. This means businesses can use GPLv3-licensed software in their operations, modify it, and even sell it as part of a product.
+
+1. Distribution Requirements: If you distribute GPLv3-licensed software (modified or unmodified), you must also provide the source code or make it accessible, along with the same GPLv3 license. This "copyleft" provision ensures that the software (and any modifications) remains free and open-source for future users, which is the core purpose of the GPL.
+
+1. No Warranty: GPLv3 makes it clear that the software is provided "as is," without any warranty, so companies using GPL software should keep this in mind.
+
+1. License Compatibility: Any derivative works or combinations with other software must be compatible with the GPL. If a business combines GPLv3 code with proprietary code, the entire combined work may need to be licensed under the GPL, depending on the specifics of how the code is combined.
+
+To summarize: Yes, you can use GPLv3-licensed software commercially, but if you distribute it (especially if modified), you have to comply with the terms of the GPLv3, which include providing the source code and licensing it under GPLv3 as well.
+
+For more information on the GPL license and its terms, please refer to the [GNU website](https://www.gnu.org/licenses/gpl-3.0.en.html).
