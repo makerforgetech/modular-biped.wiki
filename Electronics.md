@@ -2,7 +2,7 @@
 
 The project attempts to modularise the various electronic elements to allow each to be modified or upgraded depending on your specific requirements.
 
-![Electronics connection diagram](https://github.com/user-attachments/assets/2cdb6960-9f51-49ae-b70b-e4b0e2f28d5d)
+![Electronic modules diagram](https://github.com/user-attachments/assets/a8e4cfea-6a75-4390-9edb-e6e7ac3f7a04)
 
 Broadly speaking, the project requires the following components. I have included some example amazon listings, but please shop around for the best price or availability, or buy local if you can.
 - A power source and switch. I use a [USB-C PD](https://www.amazon.co.uk/Detector-Regulator-Terminal-Notebook-Removable/dp/B0BLN9DBVN/ref=sr_1_3?crid=2AU80O136Q8ZA&keywords=usb+c+pd+module&qid=1692031854&sprefix=usbc+pd+module%2Caps%2C85&sr=8-3) that allows the selection of input voltage. As I also have 3 18650 batteries connected, my switch allows me to select between the two power sources.
