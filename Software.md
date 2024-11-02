@@ -41,7 +41,7 @@ These are located in the `archived` directory of the `modules` folder.
 - **Power**: Controls the power to the robot's servos via a relay module. This was used in the original Archie design to save power when the servos were not in use.
 - **RGB**: Controls an RGB LED for visual feedback.
 
-For details on some of the hardware configurations needed to enable these modules, see the [Software Modules](./Software-Modules) section.
+For details on some of the hardware configurations needed to enable these modules, see the [Software](./Software) section.
 
 ## Module Configuration
 
@@ -207,7 +207,8 @@ You can read more about the modular configuration architecture on the MakerForge
 # Existing Modules: Key Information
 
 ## Battery monitor
-Both external and software integrated via the arduino serial connection
+Both external and software integrated via the arduino serial connection.
+
 The battery monitor uses analog input from pin A0 to read the voltage of the battery. This is then compared to a minimum value. If the value is lower than the minimum the arduino will send a signal to the pi to shut down. This reference value must be adjusted depending on your supply voltage and battery type.
 
 ## Buzzer

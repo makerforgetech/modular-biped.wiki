@@ -50,7 +50,7 @@ This module uses the `Order.h` constants to determine the type of data being sen
 
 Due to a voltage divider on the custom PCB, the A0 pin of the arduino is fed the current supply voltage from the robot. If this is a battery the value will fluctuate between a min and max range mapped between 0 and 1024 in code.
 
-To utilise the battery monitor in the python software, this range can be updated in the `battery.py` module. See the [Modules](./Software-Modules) section for more information.
+To utilise the battery monitor in the python software, this range can be updated in the `battery.py` module. See the [Software](./Software) section for more information.
 
 ### MPU6050 (accelerometer & gyroscope)
 
