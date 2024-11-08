@@ -33,7 +33,7 @@ Required electronics will be listed in the [Electronics](./Electronics) page.
 The assembly of the full robot has been created in OnShape to assist in the build process. This can be viewed [here](
 https://cad.onshape.com/documents/5c336876b11e22a4443f6784/w/87dbcbcd662012116f39d4c8/e/4835b0c4a5edc49489370a7c?renderMode=0&uiState=6722704ec0dd8d4c24e660bb).
 
-![Assembly - Buddy Full](https://github.com/makerforgetech/modular-biped/blob/develop/images/assembly_full.png)
+<img src="https://github.com/makerforgetech/modular-biped/blob/develop/images/assembly_full.png" alt="Assembly - Buddy Full" width="600">
 
 ## 3d Printed Parts (Bill of Materials)
 
@@ -109,7 +109,8 @@ There is a build guide available on the YouTube channel that covers assembly of 
 
 ## Leg
 
-![Assembly - Buddy Leg](https://github.com/makerforgetech/modular-biped/blob/develop/images/assembly_leg.png)
+
+<img src="https://github.com/makerforgetech/modular-biped/blob/develop/images/assembly_leg.png" alt="Assembly - Buddy Leg" width="600">
 
 ### Latest Update
 _A complete rebuild of the leg section to improve the design_
@@ -142,14 +143,14 @@ This isn't included in the default configuration assembly, but is a good solutio
 
 ## Body
 
-![Assembly - Buddy Body](https://github.com/makerforgetech/modular-biped/blob/develop/images/assembly_body.png)
+<img src="https://github.com/makerforgetech/modular-biped/blob/develop/images/assembly_body.png" alt="Assembly - Buddy Body" width="600">
 
 * [Body](https://cad.onshape.com/documents/2847233f33aab45fe405538e/w/bee9409e13e5a847e8629e19/e/4955af09cbb743f37936c9fa) - Current design for body and hip joint. Attach `hip` components above.
 
 ## Neck & Head
 
-![Assembly - Buddy Head](https://github.com/makerforgetech/modular-biped/blob/develop/images/assembly_head.png)
-![Assembly - Buddy Neck](https://github.com/makerforgetech/modular-biped/blob/develop/images/assembly_neck.png)
+<img src="https://github.com/makerforgetech/modular-biped/blob/develop/images/assembly_head.png" alt="Assembly - Buddy Head" height="400">
+<img src="https://github.com/makerforgetech/modular-biped/blob/develop/images/assembly_neck.png" alt="Assembly - Buddy Neck" height="400">
 
 * [Neck](https://cad.onshape.com/documents/27949bbbbc5bafd6cf0f743b/w/44ee3f569cea75dd32ed1d65/e/9ccf5cf1105a5c7e92339433) - Attaches to body and houses two micro servos (recommended MG92b).
 
@@ -160,3 +161,11 @@ _The latest version of the head to accommodate the Raspberry Pi 5 and custom PCB
 ### Head (Pi 3b+)
 _The previous version of the head to accommodate the Raspberry Pi 3b+ and custom PCB_
 * [Head](https://cad.onshape.com/documents/f4233124bf0c2cd12a0ce5e7/w/d35a21e8d93e060ed6f0ebe6/e/e8920e0b2d6baf6d7a5ec662) - Attaches to neck. Ignore outer shell component as this is WIP. Screws need to be added to mount on neck. This is an export from Fusion 360.
+
+## Community Variations
+
+The following files have been created by the community as variations on this design. The verified flag indicates that the design has been printed and tested by another community member besides the creator.
+
+| Part   | Image | Creator | Verified? | Files | Note |
+|--------|-------|---------|-----------|-------|------|
+|Neck    | <img src="https://github.com/user-attachments/assets/2cd9a73c-b4fd-4420-8804-8448f96ad4a4" alt="eighty-neck" width="300">     | Eighty |           | TBC    | Improvement to neck to allow more permanent attachment to body. Mirror in slicer to print right side |
