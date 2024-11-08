@@ -168,4 +168,4 @@ The following files have been created by the community as variations on this des
 
 | Part   | Image | Creator | Verified? | Files | Note |
 |--------|-------|---------|-----------|-------|------|
-|Neck    | <img src="https://github.com/user-attachments/assets/2cd9a73c-b4fd-4420-8804-8448f96ad4a4" alt="eighty-neck" width="300">     | Eighty |           | TBC    | Improvement to neck to allow more permanent attachment to body. Mirror in slicer to print right side |
+|Neck    | <a href="https://github.com/user-attachments/assets/2cd9a73c-b4fd-4420-8804-8448f96ad4a4"><img src="https://github.com/user-attachments/assets/2cd9a73c-b4fd-4420-8804-8448f96ad4a4" alt="eighty-neck" width="300"></a>     | Eighty |           | TBC    | Improvement to neck to allow more permanent attachment to body. Mirror in slicer to print right side |
