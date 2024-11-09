@@ -108,13 +108,13 @@ There is a build guide available on the YouTube channel that covers assembly of 
 [Leg](https://youtu.be/5eHr3Pgxeqw)
 
 ## Leg
-
-
 <img src="https://github.com/makerforgetech/modular-biped/blob/develop/images/assembly_leg.png" alt="Assembly - Buddy Leg" width="600">
 
 ### Latest Update
 _A complete rebuild of the leg section to improve the design_
 * [Leg v4](https://cad.onshape.com/documents/d0bb4171e835cc48fa703b2a/w/eca89ef3de77390d65a160cd/e/d1c771da49dd5adf32169eb6) - Includes an improved version of the leg joint with variables that can be used to adjust the size around different servos.
+
+This version uses 40mm M3 metal bolts and captive nuts to hold the leg joint together as a single piece making it easier to assemble and more robust.
 
 ### Original Parts
 _These are the original parts for the leg section, but have been replaced by the v4 update above_
@@ -152,7 +152,7 @@ This isn't included in the default configuration assembly, but is a good solutio
 <img src="https://github.com/makerforgetech/modular-biped/blob/develop/images/assembly_head.png" alt="Assembly - Buddy Head" height="400">
 <img src="https://github.com/makerforgetech/modular-biped/blob/develop/images/assembly_neck.png" alt="Assembly - Buddy Neck" height="400">
 
-* [Neck](https://cad.onshape.com/documents/27949bbbbc5bafd6cf0f743b/w/44ee3f569cea75dd32ed1d65/e/9ccf5cf1105a5c7e92339433) - Attaches to body and houses two micro servos (recommended MG92b).
+* [Neck](https://cad.onshape.com/documents/27949bbbbc5bafd6cf0f743b/w/44ee3f569cea75dd32ed1d65/e/9ccf5cf1105a5c7e92339433) - Attaches to body and houses two micro servos (recommended MG92b). Note that this version must be attached with glue. There is a community variation available that allows for a more permanent attachment.
 
 ### Head (Pi 5)
 _The latest version of the head to accommodate the Raspberry Pi 5 and custom PCB_
@@ -168,4 +168,4 @@ The following files have been created by the community as variations on this des
 
 | Part   | Image | Creator | Verified? | Files | Note |
 |--------|-------|---------|-----------|-------|------|
-|Neck    | <a href="https://github.com/user-attachments/assets/2cd9a73c-b4fd-4420-8804-8448f96ad4a4"><img src="https://github.com/user-attachments/assets/2cd9a73c-b4fd-4420-8804-8448f96ad4a4" alt="eighty-neck" width="300"></a>     | Eighty |           | TBC    | Improvement to neck to allow more permanent attachment to body. Mirror in slicer to print right side |
+|Neck    | <a href="https://github.com/user-attachments/assets/2cd9a73c-b4fd-4420-8804-8448f96ad4a4"><img src="https://github.com/user-attachments/assets/2cd9a73c-b4fd-4420-8804-8448f96ad4a4" alt="eighty-neck" width="300"></a>     | eightyFJ |           | <a href="https://cad.onshape.com/documents/3cfaa6653cffb8cc4c657db9/w/5656238860596da242f1fb81/e/4170537082a573f77b232253">OnShape</a>    | Improvement to neck to allow more permanent attachment to body. Mirror in slicer to print right side |
