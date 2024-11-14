@@ -18,6 +18,15 @@ git checkout main
 
 The following commands assume you are using a terminal and are in the project directory.
 
+## Coral TPU Accelerator (optional)
+
+If you'd like to use the Googla Coral USB Accelerator, first flash the Pi SD card with the image found in the [AIY Maker Kit](https://aiyprojects.withgoogle.com/maker/)
+([Download as of 2022-08-05](https://github.com/google-coral/aiy-maker-kit-tools/releases/download/v20220518/aiy-maker-kit-2022-05-18.img.xz))
+
+(I attempted to install the required software from the coral [getting started guide](https://coral.ai/docs/accelerator/get-started#1-install-the-edge-tpu-runtime) but I was unable to get past an error relating to grpico "GLIBC_2.29' not found")
+
+Alternatively, set Config.vision.tech to `opencv` for the original (slower) facial recognition. I am not updating this anymore so you may find some integration issues.
+
 ## Installation
 
 An installation bash script is available. Grant execute permissions and run.
@@ -47,14 +56,6 @@ For more information see the [Arduino](./Arduino) page.
 ## Running
 ```
 ./startup.sh
-```
-To execute manual control via keyboard:
-```
-./manual_startup.sh
-```
-To execute startup including a preview of the video feed (not available via SSH):
-```
-./preview_startup.sh
 ```
 
 ### Testing
@@ -96,7 +97,9 @@ subprocess.call(['shutdown', '-h', 'now'], shell=False)
 
 ### Neopixel
 
-WS1820B support is included via the Pi GPIO pin 12. Unfortunately this blocks audio output. (see the [discussion](https://github.com/dmt-labs/modular-biped/discussions/19))
+For the Pi 5 and latest PCB, the neopixels are connected via a driver board (see bill of materials). This allows the neopixels to be controlled via the I2C bus.
+
+WS1820B support can be included via the Pi GPIO pin 12 on the Pi 4 and earlier versions. Unfortunately this blocks audio output. (see the [discussion](https://github.com/dmt-labs/modular-biped/discussions/19))
 
 ```
 sudo vim /boot/config.txt
