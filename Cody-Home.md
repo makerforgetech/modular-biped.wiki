@@ -39,3 +39,12 @@ Read more here: [Community](../discussions/17)
 You can also join our active [Discord Community](https://bit.ly/makerforge-community) to post your questions, share your progress, and connect with other makers.
 
 We look forward to your participation and the exciting advancements we can achieve together in the field of modular biped robots.
+
+
+## Compute Module 5
+
+The Raspberry Pi Compute Module is a great way to save space on a project, especially when (like this one) the ports aren't required.
+
+The roadmap for Cody includes a replacement head PCB that will utilise the new Compute Module 5, with the proposed modules:
+
+![Cody CM5 Modules drawio](https://github.com/user-attachments/assets/252d62e1-3cb1-4de4-b465-e5d47017de34)
