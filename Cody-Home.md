@@ -48,3 +48,9 @@ The Raspberry Pi Compute Module is a great way to save space on a project, espec
 The roadmap for Cody includes a replacement head PCB that will utilise the new Compute Module 5, with the proposed modules:
 
 ![Cody CM5 Modules drawio](https://github.com/user-attachments/assets/252d62e1-3cb1-4de4-b465-e5d47017de34)
+
+### Discussions
+
+Various discussions are ongoing in the community relating to new functionality. See the full list here:
+
+[View all Cody Discussions](https://github.com/makerforgetech/modular-biped/discussions?discussions_q=label%3Arelease-cody)
