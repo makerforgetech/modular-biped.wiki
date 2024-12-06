@@ -63,7 +63,7 @@ Add the following modules to the carrier board as discrete components, removing 
 - Dual camera support, via CSI cable, layout so that they can be oriented easily within the head.
 - Optional single USB output to support addition of modules such as the SDR dongle.
 
-![Cody CM5 Modules drawio](https://github.com/user-attachments/assets/252d62e1-3cb1-4de4-b465-e5d47017de34)
+![CM5 modules](https://github.com/makerforgetech/modular-biped/blob/develop/circuits/CM5%20Modules.drawio.svg)
 
 Additionally the board should allow 5v input from USB-C and optionally between 5 & 25v DC (this may be managed externally via the XL4015 module, or similar).
 
