@@ -43,13 +43,45 @@ We look forward to your participation and the exciting advancements we can achie
 
 ## Compute Module 5
 
-The Raspberry Pi Compute Module is a great way to save space on a project, especially when (like this one) the ports aren't required.
+The Raspberry Pi Compute Module 5 offers a smaller form-factor than that standard Raspberry Pi at the expense of the typical connectors and ports.
 
-The roadmap for Cody includes a replacement head PCB that will utilise the new Compute Module 5, with the proposed modules:
+For the modular biped project, we don’t typically utilise the USB, ethernet, HDMI or even USB-C power connectors, and the CSI/DSI connectors for the camera are not ideally placed for the layout of the head. We also have a custom PCB that complements the Raspberry Pi, connecting to the GPIO pins and allowing support for i2s audio, neopixel support, serial connectivity and more.
+
+For the next release of the project, the proposal is to create a 'carrier board' for the CM5, that offers a small package containing the custom connectivity and modules, while also allowing for additional functionality that is not currently possible with the current release.
+
+### Proposal
+
+Create a carrier board to connect to the CM5, allow for passive and active cooling of the CM5.
+Add the following modules to the carrier board as discrete components, removing the need to purchase separate modules and assemble manually, and allowing for a PCBA (assembled PCB) to be produced by a PCB manufacturer.
+- I2S Audio Amp
+- I2S Microphone (possible two, for directional and dual channel input)
+- Neopixel via SPI. GPIO support is limited on the Raspberry Pi 5 and I2C support requires an additional module. SPI may be a solution to this.
+- TFT screen support via SPI. Unclear whether this can be supported alongside neopixels as they will be sharing the interface.
+- GPIO breakout, for modules such as the RCWL-0516 microwave motion sensor
+- I2C breakout, for I2C communication such as connection to the servo controller module
+- UART breakout, for UART communication such as serial connection to the current Arduino controller board.
+- Dual camera support, via CSI cable, layout so that they can be oriented easily within the head.
+- Optional single USB output to support addition of modules such as the SDR dongle.
 
 ![Cody CM5 Modules drawio](https://github.com/user-attachments/assets/252d62e1-3cb1-4de4-b465-e5d47017de34)
 
+Additionally the board should allow 5v input from USB-C and optionally between 5 & 25v DC (this may be managed externally via the XL4015 module, or similar).
+
+The proposal is to shrink the form factor as much as possible, including the use of smaller headers and JST connectors to minimise the footprint. Consideration should be given around wire gauge and max current required for each component.
+
+### First steps & Challenges
+
+Many of these modules have already been tested with the existing release using the Raspberry Pi 5, there are however a few challenges to move forward.
+
+The migration away from modules towards discrete components introduces complexity and challenges around EM interference and testing. There will need to be research in this area as the project progresses.
+
+SPI neopixels and TFT support has not been attempted on previous versions.
+
+The I2S amp has not been particularly successful, with the current iteration of the project resulting in a very low volume and distorted audio quality. A higher quality speaker may solve this but investigation will be required.
+
 ### Discussions
+
+Details of each module’s integration will be included in the GitHub discussion for the project.
 
 Various discussions are ongoing in the community relating to new functionality. See the full list here:
 
