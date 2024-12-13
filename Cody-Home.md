@@ -86,3 +86,10 @@ Details of each module’s integration will be included in the GitHub discussion
 Various discussions are ongoing in the community relating to new functionality. See the full list here:
 
 [View all Cody Discussions](https://github.com/makerforgetech/modular-biped/discussions?discussions_q=label%3Arelease-cody)
+
+## Installation Guide
+
+Note: This is a work in progress and here fore future reference only.
+
+1. Flash the CM5 with the Raspberry Pi OS (see this [post](https://www.makerforge.tech/posts/raspberry-pi-cm5-flash/) for details).
+2. Enable SSH, VNC (optional), SPI, I2C and Serial via `raspi-config` -> Interface Options (see [guide](https://www.raspberrypi.com/documentation/computers/configuration.html#interfacing-options)).
