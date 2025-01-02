@@ -10,7 +10,7 @@ This wiki serves as a comprehensive resource for the development and utilization
 
 ## Overview
 
-![Full project (front view)](https://github.com/dmt-labs/modular-biped/blob/cody/images/full_project_front_thumb.jpg)
+![Full project (front view)](https://github.com/dmt-labs/modular-biped/blob/buddy/images/full_project_front_pi5_thumb.jpg)
 
 The Modular Biped Robot Project is designed to provide a flexible and modular framework for robotics development using Python and C++ on the Raspberry Pi and Arduino platforms. It aims to enable developers, robotics enthusiasts, and curious individuals to experiment, create, and customize their own biped robots. With a range of features and functionalities and the option to add your own easily, the Modular Biped Robot Project offers an exciting opportunity to explore the world of robotics.
 
@@ -39,3 +39,57 @@ Read more here: [Community](../discussions/17)
 You can also join our active [Discord Community](https://bit.ly/makerforge-community) to post your questions, share your progress, and connect with other makers.
 
 We look forward to your participation and the exciting advancements we can achieve together in the field of modular biped robots.
+
+
+## Compute Module 5
+
+The Raspberry Pi Compute Module 5 offers a smaller form-factor than that standard Raspberry Pi at the expense of the typical connectors and ports.
+
+For the modular biped project, we don’t typically utilise the USB, ethernet, HDMI or even USB-C power connectors, and the CSI/DSI connectors for the camera are not ideally placed for the layout of the head. We also have a custom PCB that complements the Raspberry Pi, connecting to the GPIO pins and allowing support for i2s audio, neopixel support, serial connectivity and more.
+
+For the next release of the project, the proposal is to create a 'carrier board' for the CM5, that offers a small package containing the custom connectivity and modules, while also allowing for additional functionality that is not currently possible with the current release.
+
+### Proposal
+
+Create a carrier board to connect to the CM5, allow for passive and active cooling of the CM5.
+Add the following modules to the carrier board as discrete components, removing the need to purchase separate modules and assemble manually, and allowing for a PCBA (assembled PCB) to be produced by a PCB manufacturer.
+- I2S Audio Amp
+- I2S Microphone (possible two, for directional and dual channel input)
+- Neopixel via SPI. GPIO support is limited on the Raspberry Pi 5 and I2C support requires an additional module. SPI may be a solution to this.
+- TFT screen support via SPI. Unclear whether this can be supported alongside neopixels as they will be sharing the interface.
+- GPIO breakout, for modules such as the RCWL-0516 microwave motion sensor
+- I2C breakout, for I2C communication such as connection to the servo controller module
+- UART breakout, for UART communication such as serial connection to the current Arduino controller board.
+- Dual camera support, via CSI cable, layout so that they can be oriented easily within the head.
+- Optional single USB output to support addition of modules such as the SDR dongle.
+
+![CM5 modules](https://github.com/makerforgetech/modular-biped/blob/develop/circuits/CM5%20Modules.drawio.svg)
+
+Additionally the board should allow 5v input from USB-C and optionally between 5 & 25v DC (this may be managed externally via the XL4015 module, or similar).
+
+The proposal is to shrink the form factor as much as possible, including the use of smaller headers and JST connectors to minimise the footprint. Consideration should be given around wire gauge and max current required for each component.
+
+### First steps & Challenges
+
+Many of these modules have already been tested with the existing release using the Raspberry Pi 5, there are however a few challenges to move forward.
+
+The migration away from modules towards discrete components introduces complexity and challenges around EM interference and testing. There will need to be research in this area as the project progresses.
+
+SPI neopixels and TFT support has not been attempted on previous versions.
+
+The I2S amp has not been particularly successful, with the current iteration of the project resulting in a very low volume and distorted audio quality. A higher quality speaker may solve this but investigation will be required.
+
+### Discussions
+
+Details of each module’s integration will be included in the GitHub discussion for the project.
+
+Various discussions are ongoing in the community relating to new functionality. See the full list here:
+
+[View all Cody Discussions](https://github.com/makerforgetech/modular-biped/discussions?discussions_q=label%3Arelease-cody)
+
+## Installation Guide
+
+Note: This is a work in progress and here fore future reference only.
+
+1. Flash the CM5 with the Raspberry Pi OS (see this [post](https://www.makerforge.tech/posts/raspberry-pi-cm5-flash/) for details).
+2. Enable SSH, VNC (optional), SPI, I2C and Serial via `raspi-config` -> Interface Options (see [guide](https://www.raspberrypi.com/documentation/computers/configuration.html#interfacing-options)).
