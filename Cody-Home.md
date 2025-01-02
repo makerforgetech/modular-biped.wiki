@@ -92,4 +92,20 @@ Various discussions are ongoing in the community relating to new functionality. 
 Note: This is a work in progress and here fore future reference only.
 
 1. Flash the CM5 with the Raspberry Pi OS (see this [post](https://www.makerforge.tech/posts/raspberry-pi-cm5-flash/) for details).
-2. Enable SSH, VNC (optional), SPI, I2C and Serial via `raspi-config` -> Interface Options (see [guide](https://www.raspberrypi.com/documentation/computers/configuration.html#interfacing-options)).
+1. Enable SSH, VNC (optional), SPI, I2C and Serial via `raspi-config` -> Interface Options (see [guide](https://www.raspberrypi.com/documentation/computers/configuration.html#interfacing-options)).
+1. Clone the respository from GitHub: `git clone https://github.com/makerforgetech/modular-biped.git`
+1. Checkout the cm5 branch: `git checkout feature/cm5`
+1. Set permissions on the install script: `chmod +x install.sh`
+1. Configure the modules you'd like to install by enabling each in the config directory.
+1. Run the installer script: `./install.sh`
+1. Check for any error messages and additional steps required.
+
+### INMP441 Microphones and MAX98357A Amp
+
+Note: the microphones and amp require additional installation steps, these are located in the `installers` directory:
+
+1. Run the microphone installer: `./installers/install-mics.sh`
+1. Run the speech recognition installer: `./installers/install-speech-recognition.sh`
+1. Run the amp installer: `./installers/install-amp.sh`
+
+Some of these will create .flag files to prevent multiple installations. If you need to reinstall, you can delete these files.
