@@ -45,6 +45,8 @@ For details on some of the hardware configurations needed to enable these module
 
 ## Module Configuration
 
+![Software Architecture](https://raw.githubusercontent.com/makerforgetech/modular-biped/refs/heads/develop/Software%20Architecture.drawio.svg)
+
 Each module has its own configuration file located in the `config` directory. These files define the parameters and settings for each module. The configuration files are written in YAML format and include the following sections:
 
 - <name>: The name of the module.
