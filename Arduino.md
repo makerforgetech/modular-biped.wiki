@@ -83,6 +83,8 @@ To upload over serial pins, press the reset button on the Arduino at the point t
 
 A custom PCB has been designed to connect to the Arduino. This is available in the [circuits](https://github.com/dmt-labs/modular-biped/tree/buddy-pi3/circuits) folder.
 
+[Buddy arduino PCB gerber for printing](https://github.com/makerforgetech/modular-biped/blob/buddy/circuits/v3/body/body_3_2.zip). Send this to your PCB printing service.
+
 ![PCB layout](https://github.com/dmt-labs/modular-biped/blob/buddy-pi3/circuits/v3/body/body_pcb.png)
 
 ## Pinout
