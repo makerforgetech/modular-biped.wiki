@@ -21,19 +21,19 @@ Thank you for contributing to the project! To keep our codebase clean, stable, a
 
 ## Checklist for Creating a Pull Request
 
-[] Create an idea in the github discussion group and add your documentation there.
+[ ] Create an idea in the github discussion group and add your documentation there.
 
-[] Fork the project
+[ ] Fork the project
 
-[] Create a new branch
+[ ] Create a new branch
 
-[] Make your changes
+[ ] Make your changes
 
-[] Test your changes
+[ ] Test your changes
 
-[] Update the documentation
+[ ] Update the documentation
 
-[] Submit a PR
+[ ] Submit a PR
 
 The PR template will help you create a description, but here are some pointers to help you get started:
 
@@ -66,7 +66,7 @@ Your PR description should answer these questions:
 - Where is the documentation? Provide a link to the new or updated documentation.
 - Why is this change needed? Describe the motivation or problem it solves.
 - How was it implemented? Summarize the approach and key decisions.
-- How has it been tested using the latest release of the project? If not, it will need to be tested before it is reviewed.
+- Has it been tested using the latest release of the project? If not, it will need to be tested before it is reviewed.
 - Any breaking changes? Mention if this change affects backward compatibility.
 - Related issues: Link to any relevant GitHub issues (e.g., Closes #123).
 
@@ -79,7 +79,7 @@ A new module: PID controller for motor speed regulation.
 Adds a PID controller implementation for motor speed regulation. [Include as much information as needed to understand the change.]
 
 #### Where is the documentation?
-[link to the new documentation in the discussion group>]
+[link to the new documentation in the discussion group]
 
 #### Why is this needed?
 Without a feedback loop, the motor speed varies significantly under load.
