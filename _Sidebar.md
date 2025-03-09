@@ -1,7 +1,7 @@
 ## Contents
 
 - [Home](Home)
-- [Contributions and Discussions](Home#contributions-and-discussions)
+- [Contributions and Discussions](Contributing)
 
 Releases:
 - Cody (preview)

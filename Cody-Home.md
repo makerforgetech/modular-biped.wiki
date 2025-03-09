@@ -91,9 +91,10 @@ Various discussions are ongoing in the community relating to new functionality. 
 
 Note: This is a work in progress and here fore future reference only.
 
-1. Flash the CM5 with the Raspberry Pi OS (see this [post](https://www.makerforge.tech/posts/raspberry-pi-cm5-flash/) for details).
-1. Enable SSH, VNC (optional), SPI, I2C and Serial via `raspi-config` -> Interface Options (see [guide](https://www.raspberrypi.com/documentation/computers/configuration.html#interfacing-options)).
-1. Clone the respository from GitHub: `git clone https://github.com/makerforgetech/modular-biped.git`
+1. Flash the CM5 with the Raspberry Pi OS (see this [guide](https://www.raspberrypi.com/documentation/computers/compute-module.html#flash-compute-module-emmc) and [post](https://www.makerforge.tech/posts/raspberry-pi-cm5-flash/) for details).
+1. Boot into the OS. Enable Wifi, SSH, VNC (optional), SPI, I2C and Serial via `raspi-config` -> Interface Options (see [guide](https://www.raspberrypi.com/documentation/computers/configuration.html#interfacing-options)).
+1. Run `apt update` and `apt upgrade` to update the OS.
+1. Clone the repository from GitHub: `git clone https://github.com/makerforgetech/modular-biped.git`
 1. Checkout the cm5 branch: `git checkout feature/cm5`
 1. Set permissions on the install script: `chmod +x install.sh`
 1. Configure the modules you'd like to install by enabling each in the config directory.
