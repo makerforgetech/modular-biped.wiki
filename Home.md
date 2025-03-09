@@ -35,6 +35,8 @@ See the Software section of the wiki for more information on the code and how to
 
 We encourage active participation, contributions, and discussions from the Modular Biped Robot community. If you have any questions, ideas, suggestions, or would like to share your experiences, you can join our [GitHub Discussions](../discussions) section dedicated to the project. It's a great place to engage with other community members, exchange knowledge, and collaborate on the development of biped robotics.
 
+[Getting Started Contributing to the Project](Contributing)
+
 Read more here: [Community](../discussions/17)
 
 You can also join our active [Discord Community](https://bit.ly/makerforge-community) to post your questions, share your progress, and connect with other makers.
