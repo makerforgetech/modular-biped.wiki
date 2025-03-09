@@ -109,7 +109,7 @@ Keep it clean: Remove unnecessary comments, debug code, and unused variables.
 
 Organize commits: Use clear commit messages and group related changes logically.
 
-Tests: Add or update tests for your code where appropriate.
+Tests: Add or update tests for your code where appropriate. Run `python3 -m unittest discover -s tests` to ensure all tests pass locally before opening PR.
 
 Docs: Update documentation if your change affects how something works.
 
@@ -117,7 +117,7 @@ Docs: Update documentation if your change affects how something works.
 
 ### 5. Review Readiness
 
-Build & tests pass: Ensure your code runs successfully, is tested on the latest release and does not impact other functionality. 
+Build & tests pass: Ensure your code runs successfully, tests pass, and it is manually tested on the latest release and does not impact other functionality. 
 
 Self-review: Read your own diff and check for typos, clarity, and consistency.
 
