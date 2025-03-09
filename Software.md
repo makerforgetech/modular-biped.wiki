@@ -45,9 +45,11 @@ For details on some of the hardware configurations needed to enable these module
 
 ## Module Configuration
 
+![Software Architecture](https://raw.githubusercontent.com/makerforgetech/modular-biped/refs/heads/develop/Software%20Architecture.drawio.svg)
+
 Each module has its own configuration file located in the `config` directory. These files define the parameters and settings for each module. The configuration files are written in YAML format and include the following sections:
 
-- <name>: The name of the module.
+- `<name>`: The name of the module.
 - enabled: Whether the module is enabled or not.
 - path: The path to the module's Python file.
 - config: The configuration parameters for the module. These are passed directly to the modules `__init__` method.

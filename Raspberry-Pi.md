@@ -257,7 +257,9 @@ See the full schematic for more information (click to enlarge):
 
 [![PCB layout](https://github.com/makerforgetech/modular-biped/blob/develop/circuits/v4/Head/head_schematic.png)](https://github.com/makerforgetech/modular-biped/blob/develop/circuits/v4/Head/head_schematic.pdf)
 
-[PCB Files](https://github.com/makerforgetech/modular-biped/tree/develop/circuits/v4/Head/v4head).
+[PCB Files](https://github.com/makerforgetech/modular-biped/tree/develop/circuits/v4/Head/v4head). 
+
+[Pi 5 head gerber zip for printing](https://github.com/makerforgetech/modular-biped/blob/buddy/circuits/v4/Head/v4head/Gerber/v4head-1_0.zip)
 
 There are details of the PCB build process in the [playlist](https://www.youtube.com/watch?v=Nqp4vuDWgpw&list=PL_ua9QbuRTv4hSXOWlezwGkKHAmydy9SN)
 
@@ -267,6 +269,8 @@ Version 3 is a simpler version that supports the Raspberry Pi.
 ![PCB layout](https://github.com/dmt-labs/modular-biped/blob/buddy-pi3/circuits/v3/head/head_pcb.png)
 
 [PCB Files](https://github.com/makerforgetech/modular-biped/tree/develop/circuits/v3/head)
+
+[Pi 3b+ head gerber zip for printing](https://github.com/makerforgetech/modular-biped/blob/develop/circuits/v3/head/Gerber.zip)
 
 The following shows the pins in use on the Raspberry Pi using the custom PCB. See the [wiki](./Software) for more information on the features.
 
