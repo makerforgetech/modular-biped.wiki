@@ -110,3 +110,13 @@ Note: the microphones and amp require additional installation steps, these are l
 1. Run the amp installer: `./installers/install-amp.sh`
 
 Some of these will create .flag files to prevent multiple installations. If you need to reinstall, you can delete these files.
+
+## Feature Documentation and Unit Tests
+
+With the help of GitHub Copilot (therefore E&OE), I have been adding documentation to the repository to help with the development of the project. Take a look at the docs folder for more information.
+
+https://github.com/makerforgetech/modular-biped/tree/develop/docs
+
+I am also slowly adding unit tests to the project to ensure that the code is robust and reliable. These are located in the tests folder.
+
+https://github.com/makerforgetech/modular-biped/tree/develop/tests
