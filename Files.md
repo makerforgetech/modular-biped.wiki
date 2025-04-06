@@ -169,3 +169,5 @@ The following files have been created by the community as variations on this des
 | Part   | Image | Creator | Verified? | Files | Note |
 |--------|-------|---------|-----------|-------|------|
 |Neck    | <a href="https://github.com/user-attachments/assets/2cd9a73c-b4fd-4420-8804-8448f96ad4a4"><img src="https://github.com/user-attachments/assets/2cd9a73c-b4fd-4420-8804-8448f96ad4a4" alt="eighty-neck" width="300"></a>     | eightyFJ |           | <a href="https://cad.onshape.com/documents/3cfaa6653cffb8cc4c657db9/w/5656238860596da242f1fb81/e/4170537082a573f77b232253">OnShape</a>    | Improvement to neck to allow more permanent attachment to body. Mirror in slicer to print right side |
+|Face    | ![Screenshot 2025-04-06 153817](https://github.com/user-attachments/assets/9db5b1dd-131d-41dd-88e6-5db0f2f185d9) | eightyFJ | | <a href="https://cad.onshape.com/documents/3cfaa6653cffb8cc4c657db9/w/5656238860596da242f1fb81/e/8dc2f6e2b4e9334e3bca7a13">OnShape</a> | Improvement to face to allow AI camera to fit more cleanly |
+
