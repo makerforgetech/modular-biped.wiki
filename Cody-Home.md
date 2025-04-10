@@ -101,6 +101,10 @@ Note: This is a work in progress and here fore future reference only.
 1. Run the installer script: `./install.sh`
 1. Check for any error messages and additional steps required.
 
+### Raspberry Pi AI Camera
+
+1. Add `dtoverlay=imx500-pi5,cam0` to `/boot/firmware/config.txt` and restart.
+
 ### INMP441 Microphones and MAX98357A Amp
 
 Note: the microphones and amp require additional installation steps, these are located in the `installers` directory:
