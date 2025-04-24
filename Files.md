@@ -33,7 +33,7 @@ Required electronics will be listed in the [Electronics](./Electronics) page.
 The assembly of the full robot has been created in OnShape to assist in the build process. This can be viewed [here](
 https://cad.onshape.com/documents/5c336876b11e22a4443f6784/w/87dbcbcd662012116f39d4c8/e/4835b0c4a5edc49489370a7c?renderMode=0&uiState=6722704ec0dd8d4c24e660bb).
 
-<img src="https://github.com/makerforgetech/modular-biped/blob/develop/images/assembly_full.png" alt="Assembly - Buddy Full" width="600">
+<img src="https://github.com/user-attachments/assets/7e4e237a-b0ad-447f-82b3-af950bd478ea" alt="Assembly - Buddy Full" width="500">
 
 ## 3d Printed Parts (Bill of Materials)
 
