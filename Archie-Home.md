@@ -65,3 +65,8 @@ You can also join our active [Discord Community](https://bit.ly/makerforge-commu
 
 We look forward to your participation and the exciting advancements we can achieve together in the field of modular biped robots!
 
+
+## Variations
+
+### Simplified Archie - For Animation
+In addition to the `archie` branch in this repository, there is an [archie_simplified](https://github.com/makerforgetech/modular-biped/tree/archie_simplified). This new variation uses the latest source (buddy release) with some modifications to allow simple animated movement of the archie release. I used this to resurrect my archie build for events, however mine is no longer connected to the Raspberry Pi, so you may find some issues with this branch in that area. Be sure to check that your servo connections match the pins specified in `arduino_sketch/Config.h` as they may have changed from the original branch.
