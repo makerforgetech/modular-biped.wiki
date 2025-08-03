@@ -124,3 +124,7 @@ https://github.com/makerforgetech/modular-biped/tree/develop/docs
 I am also slowly adding unit tests to the project to ensure that the code is robust and reliable. These are located in the tests folder.
 
 https://github.com/makerforgetech/modular-biped/tree/develop/tests
+
+# Head Wiring
+
+![CM5 modules](https://github.com/makerforgetech/modular-biped/blob/develop/circuits/CM5HeadWiring.svg)
