@@ -105,7 +105,7 @@ Note: This is a work in progress and here fore future reference only.
 
 1. Add `dtoverlay=imx500-pi5,cam0` to `/boot/firmware/config.txt` and restart.
 
-### INMP441 Microphones and MAX98357A Amp
+### MEMS Microphones and MAX98357A Amp
 
 Note: the microphones and amp require additional installation steps, these are located in the `installers` directory:
 
@@ -128,3 +128,39 @@ https://github.com/makerforgetech/modular-biped/tree/develop/tests
 # Head Wiring
 
 ![CM5 modules](https://github.com/makerforgetech/modular-biped/blob/develop/circuits/CM5HeadWiring.svg)
+
+## Component List
+- Raspberry Pi Compute Module 5
+  - Heat Sink
+  - External Antenna
+- Raspberry Pi 5 Carrier Board (Custom PCB - https://github.com/makerforgetech/cm5-buddy-board)
+  - Multilayer Ceramic Capacitors MLCC - SMD/SMT KGM05AR71C104KH NEW GLOBAL PN 16V 0.1uF A 581-KGM05AR71C104KH
+  - Multilayer Ceramic Capacitors MLCC - SMD/SMT KAM05AR71C221KN NW G LOB PN 16V 220pF X7R A 581-KAM05AR71C221KN
+  - Multilayer Ceramic Capacitors MLCC - SMD/SMT 10 uF 10 VDC 20% 0402 X5R
+  - Single Colour LEDs SMD Red ht=0.55mm 16-100 mcd Side View
+  - Single Colour LEDs True Green LED
+  - Ferrite Beads 10ohm 1.10A 50mOhms 0402 Chip Bead
+  - FFC & FPC Connectors 0.5MM 22 POS R/A BTTM SMT GLD
+  - ICS-43434 MEMS Microphones Multi-Mode Microphone with IS Digital Output
+  - Board to Board & Mezzanine Connectors BergStak 0.4mm,100 position, Receptacle,1.5mm stack height
+  - Thick Film Resistors - SMD 0.1watts 1Kohms 1%
+  - Thick Film Resistors - SMD 0402 100 KOhm 1% Tol AEC-Q200
+  - Thick Film Resistors - SMD CRGCQ 0402 1M0 5% SMD Resistor
+  - Thin Film Resistors - SMD .063W 2.2Kohms 1% 0402 50ppm
+  - MAX98357 Audio Amplifiers Digital Input Class D Amplifier
+  - Diode: Buffers & Line Drivers Single Gate Open Out 1.65 to 5.5V 32mA
+- 4ohm Speaker Square
+- JST SH 1.25mm connectors
+- 12MM LED Ultra Short Momentary Push Button Switch 3-6V
+- 2A DC Magnetic Pogo Pin Connector
+- RCWL-0516 Microwave Motion Sensor
+- GC9A01 TFT LCD Display 1.28 Inch SPI
+- MPU6050 module
+- Raspberry Pi Camera Module (IMX500)
+- 10A Adjustable DC-DC Converter (for Raspberry Pi, set to 5V)
+
+## Leg Components (WIP)
+- Waveshare ST3215 Servo (number TBC)
+- Waveshare SC09 Servo (number TBC)
+- Waveshare Servo Controller Module
+- XL4015 DC-DC Converter (For servos, set to 8V)
