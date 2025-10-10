@@ -48,7 +48,11 @@ This module uses the `Order.h` constants to determine the type of data being sen
 
 ### Battery monitor
 
-Due to a voltage divider on the custom PCB, the A0 pin of the arduino is fed the current supply voltage from the robot. If this is a battery the value will fluctuate between a min and max range mapped between 0 and 1024 in code.
+Due to a voltage divider on the custom PCB, the A0 pin of the arduino is fed the supply voltage from the robot. If this is a battery the value will fluctuate between a min and max range mapped between 0 and 1024 in code.
+
+In order to use this feature, you will need to create a voltage divider by adding two resistors to the appropriate place on the Arduino PCB (diagram below, connected to A0). The value of those resistors will depend on your input voltage, so that the output voltage to A0 will not exceed 5V. (I deliberately do not provide the values in this guide as most people building this project already have resistors of different values, they can use the calculator to determine which will be appropriate.)
+
+Calculator: https://ohmslawcalculator.com/voltage-divider-calculator
 
 To utilise the battery monitor in the python software, this range can be updated in the `battery.py` module. See the [Software](./Software) section for more information.
 
