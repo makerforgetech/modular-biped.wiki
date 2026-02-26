@@ -13,6 +13,8 @@ This project utilises 3D printed parts to assemble the bipedal robot structure. 
 
 OnShape currently offers a free account which can be used to view and download the files. If you wish to edit the files, you will need to create an account and copy the files to your own workspace.
 
+It is recommended to print the project in PLA+ or PETG for better durability, but PLA can also be used for prototyping. The parts are designed to be printed without supports, but some may require minimal supports depending on your printer and settings.
+
 ## Bearings and other components
 
 In addition to the 3D printed parts you will need bearings for the joints. The diameter of the bearings has been chosen to assist in availability, as these bearings are commonly available.

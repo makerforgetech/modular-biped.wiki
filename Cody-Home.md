@@ -164,3 +164,62 @@ https://github.com/makerforgetech/modular-biped/tree/develop/tests
 - Waveshare SC09 Servo (number TBC)
 - Waveshare Servo Controller Module
 - XL4015 DC-DC Converter (For servos, set to 8V)
+
+
+# A note on Power
+If you experience power delivery issues, it may be worth running the following command in the terminal:
+```
+vcgencmd get_config usb_max_current_enable
+```
+If this is 0, it implies that the USB-C power supply is not delivering enough current to the Raspberry Pi. (this was not an issue for me, but included here for visibility).
+
+You can run the following
+```
+sudo rpi-eeprom-config --edit
+```
+Then add
+```
+PSU_MAX_CURRENT=1
+```
+This will allow the Pi to draw 5A from the power supply, if it is capable of delivering this.
+
+To remove current throttling to USB ports (if you have any) You can add the following line to `/boot/firmware/config.txt`:
+```
+usb_max_current_enable=1
+```
+[More information and context](https://www.youtube.com/watch?v=PddIeZP-wgw)
+
+
+# Modular Architecture Overview
+The Modular Biped Robot Project is built around a flexible, modular Python framework. Each hardware or software feature is encapsulated in a module, which can be enabled, configured, or extended independently. This approach allows for rapid development, customization, and easy integration of new capabilities.
+
+## Key Modules
+- BaseModule: The foundation for all modules, providing unified messaging, logging, and topic subscription. Extending this class ensures consistency and reduces boilerplate for new modules.
+- MessagingService: Abstracts communication protocols (e.g., pypubsub, MQTT), enabling modules to publish and subscribe to events using a unified interface.
+- ModuleLoader: Dynamically loads modules based on YAML configuration files, supporting environment-based filtering and dependency injection.
+- Controller & XboxController: Interfaces with game controllers (Xbox, PlayStation) for real-time robot control. Supports dynamic button/axis mapping and modifier buttons for advanced control schemes.
+- ControllerHandler: Maps controller input to robot actions using flexible YAML configuration, supporting scaling, remapping, and multiple mapping sets.
+- BusServo & I2CServo: Provides interfaces for controlling servos via serial bus or I2C, including calibration, centering, and pose management.
+- MPU6050: Integrates the MPU6050 sensor for accelerometer and gyroscope data, with error handling and continuous data streaming.
+- Neopixel (NeoPx): Controls NeoPixel LEDs using GPIO, I2C, or SPI protocols, supporting color changes, flashlight mode, and compatibility with different Raspberry Pi versions.
+- Personality: Adds interactive behaviors and personality to the robot, responding to events with animations, sounds, and LED changes.
+- Sensor: Interfaces with motion sensors using gpiozero, publishing motion events and supporting continuous testing.
+- ChatGPT: Integrates OpenAI GPT models for conversational capabilities, allowing the robot to respond to speech inputs and trigger animations.
+- RTLSDR: Interfaces with RTL Software Defined Radio for wireless data reception and event handling.
+- TelegramBot: Connects the robot to Telegram, enabling command handling and messaging via the Telegram API.
+- TFTDisplay: Manages TFT display graphics, supporting drawing, clearing, and backlight control.
+
+## Configuration & Extensibility
+Each module is configured via a YAML file in the config directory, specifying enablement, parameters, and dependencies.
+
+Modules can be customized, extended, or replaced by editing their configuration or subclassing BaseModule.
+
+The system supports environment-based filtering, so modules can be enabled only for specific hardware setups or development environments.
+
+## Recent Changes & Additions
+Improved environment filtering for module loading.
+
+Enhanced controller mapping with support for dynamic remapping and scaling.
+
+Expanded servo calibration and demonstration features.
+Unified messaging and logging across all modules.

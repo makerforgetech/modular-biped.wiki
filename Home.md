@@ -13,6 +13,14 @@ This wiki serves as a comprehensive resource for the development and utilization
 
 The Modular Biped Robot Project is designed to provide a flexible and modular framework for robotics development using Python and C++ on the Raspberry Pi and Arduino platforms. It aims to enable developers, robotics enthusiasts, and curious individuals to experiment, create, and customize their own biped robots. With a range of features and functionalities and the option to add your own easily, the Modular Biped Robot Project offers an exciting opportunity to explore the world of robotics.
 
+### Can it walk?
+
+The current version of the Buddy build is not yet capable of walking, but it can perform a range of movements and poses. The focus of the project so far has been on developing the hardware and software framework, and future versions (Cody and beyond) will be focused on improving the robot's mobility and balance to enable walking.
+
+If you are interested in contributing to the development of the walking capabilities, please join the community discussions and share your ideas and expertise!
+
+If a walking robot is something you are interested in, take a look at the BDX mini project, which is a community project emulating the Disney BDX droids. Take a look at their discord for more information: https://discord.gg/open-duck
+
 ## Versioning
 
 There are currently several versions of this project, 
