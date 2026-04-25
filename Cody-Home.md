@@ -41,6 +41,246 @@ You can also join our active [Discord Community](https://bit.ly/makerforge-commu
 We look forward to your participation and the exciting advancements we can achieve together in the field of modular biped robots.
 
 
+
+Yes — I can reconstruct a clean, updated wiki page from the current `develop` branch structure and module system. Based on the repo + current architecture (especially the modular system, `main.py`, `module_loader.py`, and the expanded module set), here’s a **modernised “Cody” wiki page** that reflects how the framework actually works now.
+
+---
+
+## 🧠 Core Architecture
+
+### Entry Point
+
+* `main.py`
+  The central runtime responsible for:
+
+  * Initialising the system
+  * Loading configured modules
+  * Managing lifecycle and execution loop
+
+### Dynamic Module System
+
+* `module_loader.py`
+  Handles:
+
+  * Dynamic discovery of modules
+  * Dependency resolution
+  * Runtime loading/unloading
+
+This reflects a shift toward a **true plugin architecture**, where modules are no longer tightly coupled to the core system.
+
+---
+
+## 🧩 Module Architecture
+
+All functionality is encapsulated in the `/modules` directory.
+
+Each module now:
+
+* Is self-contained
+* Includes its own `README.md`
+* Defines its own dependencies and configuration
+* Can be enabled/disabled via configuration or `main.py`
+
+This replaces the older monolithic documentation approach in the wiki.
+
+### Key Design Principles
+
+* **Loose coupling**: Modules interact via defined interfaces
+* **Optional inclusion**: Remove module = remove feature
+* **Scalability**: Add new modules without modifying core code
+* **Hardware abstraction**: Modules encapsulate hardware-specific logic
+
+---
+
+## 📦 Available Modules (Cody)
+
+Based on the current repo, modules include:
+
+### Motion & Control
+
+* **Animation** – Walking, turning, gestures
+* **Servos / PiServo** – Servo control (Arduino + Pi)
+* **Serial Connection** – Pi ↔ Arduino communication
+
+### Perception
+
+* **Vision** – Camera processing (IMX500 AI camera)
+* **Tracking** – Object / face tracking
+* **Motion Detection** – Microwave sensor input
+
+### Interaction
+
+* **TTS (Text-to-Speech)** – Audio output
+* **Buzzer** – Tone-based feedback
+* **Braillespeak** – Experimental tone-based communication
+* **Translator** – Language translation
+
+### AI & Integration
+
+* **ChatGPT** – Natural language processing via OpenAI
+* **Viam** – External robotics platform integration
+
+### System & Utilities
+
+* **Logging** – Debugging and telemetry
+* **PiTemperature** – System monitoring
+* **Neopixel** – LED feedback
+* **RTLSDR** – Radio signal processing
+
+These modules collectively define the robot’s capabilities and can be mixed depending on hardware configuration.
+
+---
+
+## ⚙️ Configuration & Customisation
+
+The system is designed so that:
+
+* Modules are initialised in `main.py`
+* Features can be toggled by:
+
+  * Removing module initialisation
+  * Adjusting config files in `/config`
+* Dependencies are handled per-module
+
+This allows:
+
+* Minimal builds (e.g. just motion + LEDs)
+* Full AI-enabled builds (vision + ChatGPT + tracking)
+
+---
+
+## 🔌 Hardware Abstraction
+
+Cody continues the hybrid architecture:
+
+### Raspberry Pi
+
+* High-level control
+* AI, vision, interaction
+* Module orchestration
+
+### Arduino
+
+* Real-time control
+* Servo driving
+* Sensor interfacing
+
+Communication is handled via serial modules, maintaining separation of concerns.
+
+---
+
+## 🧱 Repository Structure (Simplified)
+
+```
+modular-biped/
+├── modules/              # Self-contained feature modules
+├── config/               # Configuration files
+├── arduino_sketch/       # Arduino firmware
+├── circuits/             # PCB designs
+├── 3d_prints/            # Mechanical components
+├── installers/           # Setup scripts
+├── tests/                # Test suite
+├── main.py               # Entry point
+├── module_loader.py      # Dynamic module system
+```
+
+---
+
+## 🚀 Key Improvements in Cody
+
+Compared to earlier builds (Archie / Buddy):
+
+### 1. True Modularity
+
+* Independent module READMEs
+* Dynamic loading system
+* Reduced coupling
+
+### 2. Expanded Feature Set
+
+* AI integration (ChatGPT, Viam)
+* Advanced vision pipeline
+* Radio + sensor integrations
+
+### 3. Better Developer Experience
+
+* Cleaner separation of concerns
+* Easier to extend and debug
+* Config-driven behaviour
+
+### 4. Hardware Flexibility
+
+* Easier adaptation to new boards (e.g. CM5)
+* Modular electronics design
+
+---
+
+## 🧪 Development Workflow
+
+1. Clone the repository
+2. Install dependencies:
+
+   ```
+   pip install -r requirements.txt
+   ```
+3. Configure modules in `/config` or `main.py`
+4. Run:
+
+   ```
+   python main.py
+   ```
+
+---
+
+## 🔧 Creating a New Module
+
+Each module should:
+
+* Live in `/modules/<module_name>/`
+* Include:
+
+  * `__init__.py`
+  * Implementation file(s)
+  * `README.md`
+* Define:
+
+  * Initialisation logic
+  * Dependencies
+  * Interfaces (input/output)
+
+Then:
+
+* Register/load via `module_loader.py`
+* Initialise in `main.py`
+
+---
+
+## 🤝 Contributing
+
+The modular architecture makes it easy to contribute:
+
+* Add new modules (recommended approach)
+* Improve existing modules
+* Extend hardware support
+* Enhance configs or tooling
+
+---
+
+## 📌 Notes
+
+* The wiki is no longer the **source of truth for modules** — each module’s README is.
+* Cody is an **active development branch**, so structure and APIs may evolve.
+* Backwards compatibility with Buddy is not guaranteed.
+
+---
+
+## 🔮 Future Direction
+
+* Improved dependency management between modules
+* GUI / remote control interfaces
+* Expanded AI + autonomy capabilities
+* Broader hardware platform support
+
 ## Compute Module 5
 
 The Raspberry Pi Compute Module 5 offers a smaller form-factor than that standard Raspberry Pi at the expense of the typical connectors and ports.
